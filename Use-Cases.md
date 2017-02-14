@@ -54,7 +54,7 @@ Qualities| When offline, information is saved and synchronized once participant 
 Constraints| Participant only has option to view and delete mood event if they originally created it. |
 Includes||
 Excludes||
-Related Artifacts| EditAMood, DeleteAMood |
+Related Artifacts| EditAMood, DeleteAMood. Both are accessible when viewing a mood. |
 Notes||
 Open Issues||
 
@@ -86,7 +86,7 @@ Exceptions 3.1| Participant adds a photo that is larger than 65536 bytes. |
 3.3.1| App returns to and remains on step 3 until the participant either adds a mood or cancels. |
 ||
 ||
-Qualities| When offline, information is saved and synchronized once participant gains connectivity. |
+Qualities| When offline, information is saved and synchronised once participant gains connectivity. |
 Constraints| |
 Includes||
 Excludes||
