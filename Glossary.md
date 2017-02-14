@@ -11,6 +11,7 @@
 
 ## App Definitions
 * **Mood Event** - A user may create a mood event that has an emotional state, date, photo (optional)
+* **Mood History
 
 
 
