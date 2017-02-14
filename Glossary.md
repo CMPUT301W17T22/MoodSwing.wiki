@@ -27,6 +27,7 @@
 * To do:
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods
+* following and followers are the official names for moods
 
 ***
 License Information
