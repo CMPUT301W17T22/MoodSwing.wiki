@@ -29,6 +29,8 @@
 * add mood feed with user's mood and other users' moods
 * following and followers are the official names for moods
 * users "accept" or "decline" follow requests
+* requesting participant - the person who is asking to follow someone
+* receiving participant - the person who is accepting or declining a request
 
 ***
 License Information
