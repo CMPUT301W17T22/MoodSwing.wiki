@@ -2,7 +2,7 @@
 
 ***
 ## User Definitions
-**MIGHT CHANGE LATER**
+**MIGHT CHANGE LATER. Doesnt really make sense to have users, participants, and system admins, they all do the same thing.**
 * **User** - A person who uses the app, identified by their username.
     * *Has* a unique username.
 
@@ -28,8 +28,8 @@
     * *Can Have* a Trigger.
     * *Can Have* an Explanation.
     * *Can Have* a Social Situation.
-    * *Can Have* a Photograph (under 65536 bytes).
-    * *Can Have* a Location (current location upon creation).
+    * *Can Have* a Photograph.
+    * *Can Have* a Location.
 
 * **Mood** - Describes the mood of the participant during a Mood Event.
     * Chosen from a pre-determined list of moods.
@@ -41,7 +41,14 @@
 * **Explanation** - Long text description of what caused the mood event.
     * Intended to be lengthy. Is the size of a paragraph.
 
-* **Social Situation** - The social situation of Mood Event. The number of people around during the Mood Event.
+* **Social Situation** - The social situation of a Mood Event. 
+    * The number of people around during the Mood Event.
+
+* **Photograph** - An image attached to a Mood Event.
+    * Under 65536 bytes.
+
+* **Location** - The physical location that a Mood Event took place.
+    * The current location of the participant when the Mood Event is created.
 
 ***
 * To do:
