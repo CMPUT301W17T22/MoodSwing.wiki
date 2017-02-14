@@ -3,7 +3,7 @@ Welcome to the MoodSwing wiki!
 Use cases go here.
 
 Use Case 1 | Add a Mood Event |
--|-|
+-----------|------------------|
 Use Case Name | AddMoodEvent |
 Participating Actors | Participant |
 Goal | To Add a New Mood Event  |
