@@ -14,7 +14,8 @@
     * *Is a* Participant.
 * **Receiving Participant** - A participant who is receiving a follow request from a requesting participant.
     * *Is a* Participant.
-* **Follower** - A participant who is following another participant. 
+* **Follower** - A participant who is following another participant. This other participant is usually specified when talked about. 
+    * *Is a* Participant.
 
 * **System Administrator** - Has specific size restrictions on photos (65536 bytes).
     * *Is a* User.
@@ -53,9 +54,10 @@
     * The current location of the participant when the Mood Event is created.
 
 ***
-* To do:
+**To do:**
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods
+* Add definition for "app".
 
 
 ***
