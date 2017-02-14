@@ -1,8 +1,14 @@
-Welcome to the MoodSwing Glossary!
+# Welcome to the MoodSwing Glossary!
 
 
 ***
-# User Definitions
+## User Definitions
 * **User** - A person who uses the app, identified by their username. A participant or system administrator.
 * **Participant** - An end user of the app. Someone who uses the general functions of the app.
-* **System Administrator** - A user of the app with permissions to do back end operations. 
+* **System Administrator** - A user of the app with permissions to do back end operations.
+
+## App Definitions
+* **Mood Event** - A user may create a mood event that has an emotional state, date, photo (optional)
+
+
+
