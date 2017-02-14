@@ -23,6 +23,7 @@
 * **Trigger**
 * **Social Situation**
 
+// we are using language that says moods are added, not created.
 
 ***
 License Information
