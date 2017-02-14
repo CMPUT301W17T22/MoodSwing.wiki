@@ -23,9 +23,10 @@
 * **Trigger**
 * **Social Situation**
 
-// To do:
-// we are using language that says moods are added, not created.
-// add mood feed with user's mood and other users' moods
+***
+* To do:
+* we are using language that says moods are added, not created.
+* add mood feed with user's mood and other users' moods
 
 ***
 License Information
