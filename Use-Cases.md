@@ -13,7 +13,8 @@ Basic Flow 1| App opens a form to add a mood, and to optionally add a photo, soc
 3| Participant presses Confirm button when they are done. |
 4| App adds mood event to the app model. |
 5| Participant is returned to their mood feed. |
-|-------------------|
+||
+||
 Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
 2.1.1| App shows error informing participant that the photo is too large. |
 2.1.2| App remains on step 2. |
@@ -21,7 +22,8 @@ Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
 2.2.1| App shows error informing participant that their location was not found. |
 3| No mood is entered for the mood event. (Moods are required.) |
 3.1| App returns to and remains on step 2 until the participant either adds a mood or cancels. |
----------------------|-------------------|
+||
+||
 Qualities| Form for mood entry has appropriate data entry fields. (Map for location, list of moods for mood, etc.) |
 Constraints| There are a limited number of moods a user can pick from. (Potential location constraints.)  |
 Includes||
@@ -29,13 +31,6 @@ Excludes||
 Related Artifacts||
 Notes| Ask about location requirements. That is, can the participant only use their current location, or can they choose any location?|
 Open Issues||
-
-
-
-
-
-
-
 
 
 Use Case 2 | View A Mood Event |
@@ -62,10 +57,6 @@ Excludes||
 Related Artifacts| EditAMood, DeleteAMood |
 Notes||
 Open Issues||
-
-
-
-
 
 
 Use Case 3 | Edit a Mood Event |
@@ -104,14 +95,6 @@ Notes||
 Open Issues||
 
 
-
-
-
-
-
-
-
-
 Use Case 4 | Delete a Mood Event |
 ---------------------|-------------------|
 Use Case Name | DeleteAMoodEvent |
@@ -136,9 +119,6 @@ Excludes||
 Related Artifacts||
 Notes||
 Open Issues||
-
-
-
 
 
 Use Case 5 | Ask to Follow a Participant |
