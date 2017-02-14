@@ -4,7 +4,7 @@
 ## User Definitions
 **MIGHT CHANGE LATER. Doesnt really make sense to have users, participants, and system admins, they all do the same thing.**
 * **User** - A person who uses the app, identified by their username.
-    * *Has* a unique username.  
+    * *Has* a unique username.
 
 * **Participant** - An end user of the app. Someone who uses the general functions of the app.
     * *Can* Add a mood event to their mood history.
@@ -13,10 +13,12 @@
 * **Requesting Participant** - A participant who is requesting to follow a receiving participant.
     * *Is a* Participant.
 * **Receiving Participant** - A participant who is receiving a follow request from a requesting participant.
-    * *Is a* Participant.  
+    * *Is a* Participant.
+* **Follower** - A participant who is following another participant. 
 
 * **System Administrator** - Has specific size restrictions on photos (65536 bytes).
-    * *Is a* User.  
+    * *Is a* User.
+
 
 ## App Word Definitions
 * **Mood History** - The mood events of the participant using the app.
@@ -24,7 +26,7 @@
 
 * **Mood Event** - A unit of info that can be made by a participant that describes a particular instance of how the participant was feeling and why.
     * *Has* a Mood.
-    * *Has* a Date (the current date upon creation).
+    * *Has* a date (the current date upon creation).
     * *Can Have* a Trigger.
     * *Can Have* an Explanation.
     * *Can Have* a Social Situation.
@@ -58,5 +60,3 @@
 
 ***
 License Information
-
-
