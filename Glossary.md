@@ -2,35 +2,52 @@
 
 ***
 ## User Definitions
-**MIGHT CHANGE LATER** - A person who uses the app, identified by their username.
+**MIGHT CHANGE LATER**
+* **User** - A person who uses the app, identified by their username.
     * *Has* a unique username.
+
 * **Participant** - An end user of the app. Someone who uses the general functions of the app.
     * *Can* Add a mood event to their mood history.
     * *Can* View a mood event.
     * *Is a* User.
-* **System Administrator** - Back end user, provider of the app.
+* **Requesting Participant** - A participant who is requesting to follow a receiving participant.
+    * *Is a* Participant.
+* **Receiving Participant** - A participant who is receiving a follow request from a requesting participant.
+    * *Is a* Participant.
+
+* **System Administrator** - Has specific size restrictions on photos (65536 bytes).
     * *Is a* User.
 
-## App Definitions
-* **Mood History**
-    * *Has* Mood Events of a particular participant.
-* **Mood Event**
-    * *Has* an Emotional State.
+## App Word Definitions
+* **Mood History** - The mood events of the participant using the app.
+    * *Has* the Mood Events of the participant using the app (can have nothing).
+
+* **Mood Event** - A unit of info that can be made by a participant that describes a particular instance of how the participant was feeling and why.
+    * *Has* a Mood.
+    * *Has* a Date (the current date upon creation).
     * *Can Have* a Trigger.
+    * *Can Have* an Explanation.
     * *Can Have* a Social Situation.
-    * *Can Have* a Photograph.
-* **Emotional State**
-* **Trigger**
-* **Social Situation**
+    * *Can Have* a Photograph (under 65536 bytes).
+    * *Can Have* a Location (current location upon creation).
+
+* **Mood** - Describes the mood of the participant during a Mood Event.
+    * Chosen from a pre-determined list of moods.
+    * Represented by an emoticon that matches the mood. (Angry, sad, disgusted, etc.)
+
+* **Trigger** - Short text description of what triggered the mood event.
+    * Maximum 20 characters in length.
+
+* **Explanation** - Long text description of what caused the mood event.
+    * Intended to be lengthy. Is the size of a paragraph.
+
+* **Social Situation** - The social situation of Mood Event. The number of people around during the Mood Event.
 
 ***
 * To do:
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods
-* following and followers are the official names for moods
-* users "accept" or "decline" follow requests
-* requesting participant - the person who is asking to follow someone
-* receiving participant - the person who is accepting or declining a request
+
 
 ***
 License Information
