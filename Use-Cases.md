@@ -39,25 +39,25 @@ Open Issues||
 Use Case 2 | View A Mood Event |
 ---------------------|-------------------|
 Use Case Name | ViewAMoodEvent |
-Participating Actors |Participant |
+Participating Actors | Participant |
 Goal | Participant views more details of the mood event. This includes all the optional details of a mood event. |
 Trigger | Participant choose a mood event  from a mood history or their mood feed.  |
 Precondition | Participant knows what mood event they would like to see more details about. |
-Postcondition | On success, mood event details for the selected mood are displayed. |
+Postcondition | On success, mood event details for the selected mood are displayed. Edit and delete options are displayed if the mood event is owned by the participant. |
 ||
 ||
 Basic Flow 1| Participant selects a mood event to view more details about. |
-2| App opens a page listing all details of the mood event, including who the mood was created by. |
+2| App opens a page listing all details of the mood event, including who the mood was created by. Includes options to edit/delete mood event if created by the user. |
 ||
 ||
 Exceptions||
 ||
 ||
-Qualities| When offline, information is saved and synchronized once participant gains connectivity|
-Constraints| Participant only has option to view and delete mood event if they originally created it. |
+Qualities| When offline, user is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. |
+Constraints| User must be online to properly view mood events in their entirety. |
 Includes||
 Excludes||
-Related Artifacts| EditAMood, DeleteAMood |
+Related Artifacts| EditAMoodEvent, DeleteAMoodEvent. (A participant can edit or delete a mood event after viewing it. |
 Notes||
 Open Issues||
 <br /><br />
@@ -91,8 +91,8 @@ Exceptions 3.1| Participant adds a photo that is larger than 65536 bytes. |
 3.3.1| App returns to and remains on step 3 until the participant either adds a mood or cancels. |
 ||
 ||
-Qualities| When offline, information is saved and synchronized once participant gains connectivity. |
-Constraints| brief textual explanation is no more than 3 words or 20 characters long |
+Qualities| When disconnected from the internet after viewing a mood event, any changed information is saved and synchronized once participant gains connectivity. |
+Constraints| Brief textual explanation is no more than 3 words or 20 characters long. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -119,7 +119,7 @@ Basic Flow 1| Participant is prompted with a message asking to confirm that they
 5| A confirmation message appears notifying participant of successful deletion.|
 ||
 ||
-Qualities|When offline, information is saved and synchronized once participant gains connectivity.|
+Qualities| If disconnected from the internet after viewing a mood event, information is saved and synchronized once participant gains connectivity. |
 Constraints| |
 Includes||
 Excludes||
