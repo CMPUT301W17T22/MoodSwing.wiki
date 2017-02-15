@@ -174,17 +174,17 @@ Postcondition | Requesting participant’s request is accepted or denied, and ac
 ||
 Basic Flow 1| App prompts receiving participant with notification of request |
 2| Receiving participant accepts or denies request. |
-3| Upon accept, receiving participant is added to requesting participants following list.  |
-4| Upon reject, request is removed. |
+3| Upon accept, receiving participant is added to requesting participants following list, and the receiving participant is notified of the request being accepted. |
+4| Upon rejection of request, request is removed, and the requesting participant is not notified. |
 5| Confirmation message is displayed showing receiving participant’s choice. |
 ||
 ||
-Qualities| |
+Qualities| Requesting participant is not notified if their request is declined. |
 Constraints| |
 Includes||
 Excludes||
 Related Artifacts||
-Notes| Is the requesting participant notified of the result of their request? If the follow is accepted, are they notified? But not if the follow is declined? |
+Notes||
 Open Issues||
 <br /><br />
 
