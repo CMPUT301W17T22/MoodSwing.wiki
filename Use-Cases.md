@@ -32,7 +32,7 @@ Related Artifacts||
 Notes| Ask about location requirements. That is, can the participant only use their current location, or can they choose any location?|
 Open Issues||
 
-
+<br /><br />
 Use Case 2 | View A Mood Event |
 ---------------------|-------------------|
 Use Case Name | ViewAMoodEvent |
