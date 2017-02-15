@@ -8,6 +8,7 @@ Trigger | The participant chooses the Add Mood Event option |
 Precondition | The participant knows their mood. Optionally, the participant has a photo, a social situation, a reason why the mood event happened, a trigger for the mood event, and their current location. |
 Postcondition | On success, user sees their mood feed with their new mood event on the top. |
 ||
+||
 Basic Flow 1| App opens a form to add a mood, and to optionally add a photo, social situation, reason for the mood event, a trigger for the mood event, and their current location. |
 2| Participant adds the information they want to the form. |
 3| Participant presses Confirm button when they are done. |
@@ -25,13 +26,15 @@ Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
 ||
 ||
 Qualities| Form for mood entry has appropriate data entry fields. (Map for location, list of moods for mood, etc.) |
-Constraints| There are a limited number of moods a user can pick from. (Potential location constraints.)  |
+Constraints| There are a limited number of moods a user can pick from. (Potential location constraints.), brief textual explanation is no more than 3 words or 20 characters long.  |
 Includes||
 Excludes||
 Related Artifacts||
 Notes| Ask about location requirements. That is, can the participant only use their current location, or can they choose any location?|
 Open Issues||
 <br /><br />
+
+
 
 Use Case 2 | View A Mood Event |
 ---------------------|-------------------|
@@ -54,7 +57,7 @@ Qualities| When offline, information is saved and synchronized once participant 
 Constraints| Participant only has option to view and delete mood event if they originally created it. |
 Includes||
 Excludes||
-Related Artifacts| EditAMood, DeleteAMood. Both are accessible when viewing a mood. |
+Related Artifacts| EditAMood, DeleteAMood |
 Notes||
 Open Issues||
 <br /><br />
@@ -88,13 +91,15 @@ Exceptions 3.1| Participant adds a photo that is larger than 65536 bytes. |
 3.3.1| App returns to and remains on step 3 until the participant either adds a mood or cancels. |
 ||
 ||
-Qualities| When offline, information is saved and synchronised once participant gains connectivity. |
-Constraints| |
+Qualities| When offline, information is saved and synchronized once participant gains connectivity. |
+Constraints| brief textual explanation is no more than 3 words or 20 characters long |
 Includes||
 Excludes||
 Related Artifacts||
 Notes||
 Open Issues||
+<br /><br />
+
 
 
 Use Case 4 | Delete a Mood Event |
@@ -121,33 +126,151 @@ Excludes||
 Related Artifacts||
 Notes||
 Open Issues||
+<br /><br />
+
 
 
 Use Case 5 | Ask to Follow a Participant |
 ---------------------|-------------------|
 Use Case Name |AskToFollow|
-Participating Actors | Following Participant, Follower Participant |
-Goal | Participant requests to follow another participant |
-Trigger | Participant chooses option to follow a participant |
-Precondition | Participant knows username of fellow participant they wish to follow. |
-Postcondition | On success, participant is returned to previous view with confirmation message,  other participant is granted ability to accept or deny follow request. |
+Participating Actors | Requesting Participant, Receiving Participant |
+Goal | Requesting participant requests to follow receiving participant |
+Trigger | Requesting participant chooses option to follow a participant |
+Precondition | Requesting participant knows username of receiving participant they wish to follow. |
+Postcondition | On success, requesting participant is returned to previous view with confirmation message,  receiving participant is granted ability to accept or deny follow request. |
 ||
 ||
-Basic Flow 1| System prompts participant to enter username of participant to follow. |
-2| Participant enters desired username.|
-3| After submitting username, participant with that username receives follow request.|
-4| Current participant is returned to their previous screen.|
+Basic Flow 1| System prompts requesting participant to enter username of receiving participant to follow. |
+2| Requesting participant enters desired username.|
+3| After submitting username, receiving participant with that username receives follow request.|
+4| Requesting participant is returned to their previous screen.|
 ||
 ||
 Exceptions 2|Username does not exist. |
-2.1| A message is displayed notifying participant of non-existent name. |
+2.1| A message is displayed notifying Requesting participant of non-existent name. |
 2.2| User most repeat 2 until a valid username is entered|
 ||
 ||
 Qualities|System adds username once 2 is completed within two seconds.|
-Constraints| User may not be allowed to add their own username. |
+Constraints| Requesting participant is not allowed to add their own username or participants the requesting participant is currently following. |
 Includes||
 Excludes||
 Related Artifacts||
 Notes||
 Open Issues||
+<br /><br />
+
+
+
+Use Case 6 | Approve Followers|
+---------------------|-------------------|
+Use Case Name | ApproveFollowers |
+Participating Actors | Requesting Participant, Receiving Participant |
+Goal | User either approves or rejects a follow request. |
+Trigger | Receiving Participant receives notification of follow request. |
+Precondition | |
+Postcondition | Following Participant’s request is accepted or denied |
+||
+||
+Basic Flow 1| System prompt receiving participant with notification of request |
+2| Receiving participant accepts or denies request. |
+3| Upon accept, requesting participant is added to friends list.  |
+4| Upon reject, requesting participant’s request is removed. |
+5| Confirmation message is displaying showing requesting participant’s choice. |
+||
+||
+Qualities| |
+Constraints| |
+Includes||
+Excludes||
+Related Artifacts||
+Notes||
+Open Issues||
+<br /><br />
+
+
+
+
+
+Use Case 7 | View Mood Feed |
+---------------------|-------------------|
+Use Case Name | ViewMoodFeed |
+Participating Actors | Participant |
+Goal | Participant views most recent mood events of other participants they follow  |
+Trigger | Participant chooses to view Mood Feed. |
+Precondition |  |
+Postcondition | On success, mood events displayed. |
+||
+||
+Basic Flow 1| Participant navigates to Mood Feed |
+2| Any most recent moods of other Participants followed by Participant displayed |
+3| Participant has option to filter and sort Mood Feed values |
+4| If 3 occurs, appropriate Mood Feed values are displayed|
+||
+||
+Qualities| Mood events are sorted by date and time in reverse chronological order, Mood Events can be filtered to only show results in most recent week, Mood Events can be filtered to only show results with specific emotional state, Mood Events can be filtered to only show results with a matching keyword in reason why text|
+Constraints| Participant’s own most recent mood is not displayed, only Participants that have accepted the user’s follow request have their most recent moods displayed |
+Includes||
+Excludes||
+Related Artifacts||
+Notes||
+Open Issues||
+<br /><br />
+
+
+
+Use Case 8 | View Mood History|
+---------------------|-------------------|
+Use Case Name | ViewMoodHistory |
+Participating Actors | Participant |
+Goal | Participant views their mood history as a list |
+Trigger | Participant chooses to view Mood History |
+Precondition | |
+Postcondition | On success, Participant’s Mood Events displayed. |
+||
+||
+Basic Flow 1| Participant navigates to Mood History|
+2| Any moods events of Participant are displayed. |
+3| Participant has option to filter and sort Mood History values |
+4| If 3 occurs, appropriate Mood History values are displayed|
+||
+||
+Qualities|Mood events are sorted by date and time in reverse chronological order, Mood Events can be filtered to only show results in most recent week, Mood Events can be filtered to only show results with specific emotional state, Mood Events can be filtered to only show results with a matching keyword in reason why text|
+Constraints|Only participant’s own most mood events are displayed |
+Includes||
+Excludes||
+Related Artifacts||
+Notes||
+Open Issues||
+<br /><br />
+
+Use Case 9 |View Mood Map|
+---------------------|-------------------|
+Use Case Name | ViewMoodMap |
+Participating Actors | Participant|
+Goal | Participant views Mood Events on a geographic map |
+Trigger | Participant chooses to view map|
+Precondition | |
+Postcondition |Events are returned on Mood Map |
+||
+||
+Basic Flow 1| Participant navigates to map of Mood Events|
+2| A map of mood events from the Participant’s history is displayed|
+3| Participant may choose to view map of Mood Events from other followed Participants|
+4| Participant may also choose to view map of most recent Mood Events of other participants within 5km of current location. |
+||
+||
+Exceptions 2| Participant’s location is not found. |
+2.1| Application notifies user of error and closes mood map. |
+||
+||
+Qualities|System shows emotional states and usernames (if applicable) of Mood Events nearby. |
+Constraints| All emotional states shown must have locations attached. User must have all required location services enabled and working to view map. |
+Includes||
+Excludes||
+Related Artifacts||
+Notes||
+Open Issues||
+<br /><br />
+
+
