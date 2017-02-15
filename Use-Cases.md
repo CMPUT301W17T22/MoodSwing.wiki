@@ -114,7 +114,7 @@ Postcondition | On success, participant is returned to whichever view they selec
 ||
 Basic Flow 1| Participant is prompted with a message asking to confirm that they want to delete. |
 2| If participant cancels the deletion, they are returned to the view details screen for that mood event. |
-3| If participant confirms the deletion, the system deletes the mood event. |
+3| If participant confirms the deletion, the app deletes the mood event. |
 4| Upon successful completion of 3, the participant is returned to the screen they selected to view the mood event from. |
 5| A confirmation message appears notifying participant of successful deletion.|
 ||
@@ -135,24 +135,24 @@ Use Case 5 | Ask to Follow a Participant |
 Use Case Name |AskToFollow|
 Participating Actors | Requesting Participant, Receiving Participant |
 Goal | Requesting participant requests to follow receiving participant. |
-Trigger | Requesting participant chooses option to follow a participant. |
+Trigger | Requesting participant chooses to follow a participant. |
 Precondition | Requesting participant knows username of receiving participant they wish to follow. |
-Postcondition | On success, requesting participant is returned to previous view with confirmation message, and the receiving participant is granted the ability to accept or deny the follow request. |
+Postcondition | On success, requesting participant is returned to previous view with confirmation message of the request, and the receiving participant is granted the ability to accept or deny the follow request. |
 ||
 ||
-Basic Flow 1| System prompts requesting participant to enter username of receiving participant to follow. |
-2| Requesting participant enters desired username.|
+Basic Flow 1| App prompts requesting participant to enter username of receiving participant to follow. |
+2| Requesting participant enters receiving participants username.|
 3| After submitting username, receiving participant with that username receives follow request.|
 4| Requesting participant is returned to their previous screen.|
 ||
 ||
-Exceptions 2|Username does not exist. |
-2.1| A message is displayed notifying Requesting participant of non-existent name. |
+Exceptions 2| Username does not exist. |
+2.1| A message is displayed notifying requesting participant that the name they entered does not exist. |
 2.2| Requesting participant must repeat 2 until a valid username is entered or they cancel. |
 ||
 ||
-Qualities|System adds username once 2 is completed within two seconds.|
-Constraints| Requesting participant is not allowed to add their own username or participants the requesting participant is currently following. |
+Qualities| App adds username to their following list once 2 is completed within two seconds.|
+Constraints| Requesting participant is not allowed to add their own username or participants they are already following. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -162,21 +162,21 @@ Open Issues||
 
 
 
-Use Case 6 | Approve Followers|
+Use Case 6 | Handle a Follow Request |
 ---------------------|-------------------|
-Use Case Name | ApproveFollowers |
+Use Case Name | HandleFollowRequest |
 Participating Actors | Requesting Participant, Receiving Participant |
-Goal | Receiving participant either approves or rejects a follow request. |
-Trigger | Receiving participant receives notification of follow request and chooses to view it. |
+Goal | Receiving participant either approves or rejects a follow request from the requesting participant. |
+Trigger | Receiving participant receives notification of a follow request and chooses to view it. |
 Precondition |  |
 Postcondition | Requesting participant’s request is accepted or denied, and accordingly the requesting participant is able or not able to view the receiving participants mood events. |
 ||
 ||
-Basic Flow 1| System prompt receiving participant with notification of request |
+Basic Flow 1| App prompts receiving participant with notification of request |
 2| Receiving participant accepts or denies request. |
-3| Upon accept, requesting participant is added to friends list.  |
-4| Upon reject, requesting participant’s request is removed. |
-5| Confirmation message is displaying showing requesting participant’s choice. |
+3| Upon accept, receiving participant is added to requesting participants following list.  |
+4| Upon reject, request is removed. |
+5| Confirmation message is displayed showing receiving participant’s choice. |
 ||
 ||
 Qualities| |
@@ -184,7 +184,7 @@ Constraints| |
 Includes||
 Excludes||
 Related Artifacts||
-Notes||
+Notes| Is the requesting participant notified of the result of their request? If the follow is accepted, are they notified? But not if the follow is declined? |
 Open Issues||
 <br /><br />
 
@@ -196,7 +196,7 @@ Use Case 7 | View Mood Feed |
 ---------------------|-------------------|
 Use Case Name | ViewMoodFeed |
 Participating Actors | Participant |
-Goal | Participant views most recent mood events of other participants they follow  |
+Goal | Participant views most recent mood events of other participants they follow.  |
 Trigger | Participant chooses to view Mood Feed. |
 Precondition |  |
 Postcondition | On success, mood events displayed. |
@@ -264,7 +264,7 @@ Exceptions 2| Participant’s location is not found. |
 2.1| Application notifies user of error and closes mood map. |
 ||
 ||
-Qualities|System shows emotional states and usernames (if applicable) of Mood Events nearby. |
+Qualities| App shows emotional states and usernames (if applicable) of Mood Events nearby. |
 Constraints| All emotional states shown must have locations attached. User must have all required location services enabled and working to view map. |
 Includes||
 Excludes||
