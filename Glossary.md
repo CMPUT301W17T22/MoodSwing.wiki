@@ -59,6 +59,7 @@
 ## To do:
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
+* add license information
 
 
 ***
