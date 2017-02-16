@@ -17,3 +17,5 @@ The following use cases and user stories should be completed for project part 5:
 * **Use Case 6** - Handle a Follow Request
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
+* **"Wow" feature** - TBD
+    * API will likely need researching before project part 4 is reached
