@@ -25,6 +25,12 @@
 * **Explanation** - Long text description of what caused the mood event.
     * Intended to be lengthy. Is the size of a paragraph.
 
+* **Follow** - Choosing to receive updates from a given user.
+    * Requesting participant must receive confirmation from receiving participant.
+
+* **History** - A user's own mood history.
+    * Allows a participant to view their past Moods.
+
 * **Location** - The physical location that a Mood Event took place.
     * The current location of the participant when the Mood Event is created.
 
