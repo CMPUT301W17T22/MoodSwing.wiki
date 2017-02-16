@@ -5,7 +5,7 @@ Use Case Name | AddMoodEvent |
 Participating Actors | Participant |
 Goal | To Add a New Mood Event  |
 Trigger | The participant chooses the Add Mood Event option |
-Precondition | The participant knows their mood. Optionally, the participant has a photo, a social situation, a reason why the mood event happened, a trigger for the mood event, and their current location. |
+Precondition | The participant knows their mood. Optionally, the participant also has a photo, a social situation, a reason why the mood event happened, a trigger for the mood event, and their current location. The participant is also logged in to their account. |
 Postcondition | On success, user sees their mood feed with their new mood event on the top. |
 ||
 ||
@@ -42,7 +42,7 @@ Use Case Name | ViewAMoodEvent |
 Participating Actors | Participant |
 Goal | Participant views more details of the mood event. This includes all the optional details of a mood event. |
 Trigger | Participant choose a mood event  from a mood history or their mood feed.  |
-Precondition | Participant knows what mood event they would like to see more details about. |
+Precondition | Participant knows what mood event they would like to see more details about, and they are logged in. |
 Postcondition | On success, mood event details for the selected mood are displayed. Edit and delete options are displayed if the mood event is owned by the participant. |
 ||
 ||
@@ -70,7 +70,7 @@ Use Case Name | EditAMoodEvent|
 Participating Actors | Participant |
 Goal | Participant may change any details of their mood event. |
 Trigger | Participant is viewing a mood event and chooses to edit that mood event. |
-Precondition | Participant is viewing one of their mood events, and knows what they would like to change about it. |
+Precondition | Participant is viewing one of their mood events, and knows what they would like to change about it. The participant is also logged in. |
 Postcondition | On success, the mood event is updated to match the info entered by the participant, and the participant is brought back to viewing the mood. |
 ||
 ||
@@ -108,7 +108,7 @@ Use Case Name | DeleteAMoodEvent |
 Participating Actors | Participant |
 Goal | Participant deletes one of their mood events. |
 Trigger | Participant chooses to delete one of their mood events. |
-Precondition | Participant is viewing a mood event they created and chooses to delete it. |
+Precondition | Participant is viewing a mood event they created and chooses to delete it while logged in to their account. |
 Postcondition | On success, participant is returned to whichever view they selected to view a mood event from with confirmation message of deletion. |
 ||
 ||
@@ -136,7 +136,7 @@ Use Case Name |AskToFollow|
 Participating Actors | Requesting Participant, Receiving Participant |
 Goal | Requesting participant requests to follow receiving participant. |
 Trigger | Requesting participant chooses to follow a participant. |
-Precondition | Requesting participant knows username of receiving participant they wish to follow. |
+Precondition | Requesting participant knows username of receiving participant they wish to follow and is logged in to their account. |
 Postcondition | On success, requesting participant is returned to previous view with confirmation message of the request, and the receiving participant is granted the ability to accept or deny the follow request. |
 ||
 ||
@@ -168,19 +168,20 @@ Use Case Name | HandleFollowRequest |
 Participating Actors | Requesting Participant, Receiving Participant |
 Goal | Receiving participant either approves or rejects a follow request from the requesting participant. |
 Trigger | Receiving participant receives notification of a follow request and chooses to view it. |
-Precondition |  |
+Precondition | Participant is logged in to their account. |
 Postcondition | Requesting participant’s request is accepted or denied, and accordingly the requesting participant is able or not able to view the receiving participants mood events. |
 ||
 ||
 Basic Flow 1| App prompts receiving participant with notification of request |
 2| Receiving participant accepts or denies request. |
 3| Upon accept, receiving participant is added to requesting participants following list, and the receiving participant is notified of the request being accepted. |
-4| Upon rejection of request, request is removed, and the requesting participant is not notified. |
+4| Upon rejection of request, request is removed. |
 5| Confirmation message is displayed showing receiving participant’s choice. |
 ||
 ||
-Qualities| Requesting participant is not notified if their request is declined. |
-Constraints| |
+Exceptions||
+Qualities| Requesting participant is not notified if their request is declined, but is notified if it is accepted.. |
+Constraints||
 Includes||
 Excludes||
 Related Artifacts||
@@ -196,20 +197,21 @@ Use Case 7 | View Mood Feed |
 ---------------------|-------------------|
 Use Case Name | ViewMoodFeed |
 Participating Actors | Participant |
-Goal | Participant views most recent mood events of other participants they follow.  |
+Goal | Participant views most recent mood events of the other participants they follow.  |
 Trigger | Participant chooses to view Mood Feed. |
-Precondition |  |
-Postcondition | On success, mood events displayed. |
+Precondition | Participant is logged in to their account. |
+Postcondition | On success, appropriate mood events are displayed. |
 ||
 ||
-Basic Flow 1| Participant navigates to Mood Feed |
-2| Any most recent moods of other Participants followed by Participant displayed |
-3| Participant has option to filter and sort Mood Feed values |
-4| If 3 occurs, appropriate Mood Feed values are displayed|
+Basic Flow 1| Participant navigates to the Mood Feed. |
+2| The most recent mood event of the participants followed are displayed. |
+3| Participant has the option to filter and sort their Mood Feed. |
+4| If 3 occurs, appropriate Mood Feed values are displayed. |
 ||
 ||
-Qualities| Mood events are sorted by date and time in reverse chronological order, Mood Events can be filtered to only show results in most recent week, Mood Events can be filtered to only show results with specific emotional state, Mood Events can be filtered to only show results with a matching keyword in reason why text|
-Constraints| Participant’s own most recent mood is not displayed, only Participants that have accepted the user’s follow request have their most recent moods displayed |
+Exceptions||
+Qualities| Mood events are sorted by date and time in reverse chronological order, with the most recent being first. Mood Events can be filtered to only show results in the past week. Mood Events can be filtered to only show results with a specific emotional state. Mood Events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant is not following any other participant's, an appropriate message is displayed. |
+Constraints| Participant’s own most recent mood is not displayed, and only participants that have accepted the user’s follow request have their most recent moods displayed. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -219,24 +221,25 @@ Open Issues||
 
 
 
-Use Case 8 | View Mood History|
+Use Case 8 | View Mood History |
 ---------------------|-------------------|
 Use Case Name | ViewMoodHistory |
 Participating Actors | Participant |
-Goal | Participant views their mood history as a list |
-Trigger | Participant chooses to view Mood History |
-Precondition | |
+Goal | Participant views their mood history as a list in reverse chronological order. |
+Trigger | Participant chooses to view their Mood History, |
+Precondition | Participant is logged in to their account |
 Postcondition | On success, Participant’s Mood Events displayed. |
 ||
 ||
-Basic Flow 1| Participant navigates to Mood History|
-2| Any moods events of Participant are displayed. |
+Basic Flow 1| Participant navigates to their Mood History. |
+2| All mood events of the Participant are displayed. |
 3| Participant has option to filter and sort Mood History values |
 4| If 3 occurs, appropriate Mood History values are displayed|
 ||
 ||
-Qualities|Mood events are sorted by date and time in reverse chronological order, Mood Events can be filtered to only show results in most recent week, Mood Events can be filtered to only show results with specific emotional state, Mood Events can be filtered to only show results with a matching keyword in reason why text|
-Constraints|Only participant’s own most mood events are displayed |
+Exceptions||
+Qualities| Mood events are sorted by date and time in reverse chronological order, mood events can be filtered to only show results in most recent week, mood events can be filtered to only show results with specific emotional state, mood events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant does not have any mood events, an appropriate message is displayed. |
+Constraints | Only the participant’s own mood events are displayed. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -247,31 +250,31 @@ Open Issues||
 Use Case 9 |View Mood Map|
 ---------------------|-------------------|
 Use Case Name | ViewMoodMap |
-Participating Actors | Participant|
-Goal | Participant views Mood Events on a geographic map |
-Trigger | Participant chooses to view map|
-Precondition | |
-Postcondition |Events are returned on Mood Map |
+Participating Actors | Participant |
+Goal | Participant views mood events on a geographical map. |
+Trigger | Participant chooses to view their mood map.|
+Precondition | The participant is logged in to their account. |
+Postcondition | Mood events are returned on mood map |
 ||
 ||
-Basic Flow 1| Participant navigates to map of Mood Events|
-2| A map of mood events from the Participant’s history is displayed|
-3| Participant may choose to view map of Mood Events from other followed Participants|
-4| Participant may also choose to view map of most recent Mood Events of other participants within 5km of current location. |
+Basic Flow 1| Participant navigates to the map of mood events. |
+2| A map of mood events from the participant’s mood history is displayed. |
+3| Participant may also choose to view a map of most recent mood events from other followed participants. |
+4| Participant may also choose to view a map of most recent mood events of other participants within 5km of current location. |
 ||
 ||
 Exceptions 2| Participant’s location is not found. |
 2.1| Application notifies user of error and closes mood map. |
 ||
 ||
-Qualities| App shows emotional states and usernames (if applicable) of Mood Events nearby. |
+Qualities| App shows emotional states and usernames (if applicable) of mood events nearby. App loads appropriate mood events within 5 seconds. App should be able to recognize when there are no mood events on the map and display an appropriate message. |
 Constraints| All emotional states shown must have locations attached. User must have all required location services enabled and working to view map. |
 Includes||
 Excludes||
 Related Artifacts||
-Notes||
+Notes| Should the map just close if the location is not found? Or should it just sit there unpopulated? |
 Open Issues||
 <br /><br />
 
 
-Identify actors: https://goo.gl/P7DiQJ, used to brainstorm use cases
+Identify actors: https://goo.gl/P7DiQJ, used to brainstorm use cases.
