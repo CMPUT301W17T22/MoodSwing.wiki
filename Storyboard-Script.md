@@ -1,0 +1,1 @@
+Angus has just downloaded MoodSwing from his mobile devices application store.
