@@ -22,8 +22,6 @@
 
 
 ## App Word Definitions
-* **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
-
 * **Explanation** - Long text description of what caused the mood event.
     * Intended to be lengthy. Is the size of a paragraph.
 
@@ -55,12 +53,19 @@
 * **Trigger** - Short text description of what triggered the mood event.
     * Maximum 20 characters in length.
 
+
+## Wiki Word Definitions
+* **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
+
+* **Use Case** - A list of actions/events defining the interactions between an actor and a system to achieve a goal.
+
+* **User Story** - Captures a description of a software feature from a user-end perspective. The user story describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement.
+
 ***
 ## To do:
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
 * add license information
-* definitions for "use case" and "user story"?
 
 
 ***
@@ -70,3 +75,11 @@
 ## References:
 * **"App" definition** - https://en.wikipedia.org/wiki/Mobile_app
     * grab date: 15-02-2017
+
+* **"Use Case" definition** - https://en.wikipedia.org/wiki/Use_case
+    * grab date: 15-02-2017
+
+* **"User Story" definition** - http://searchsoftwarequality.techtarget.com/definition/user-story
+    * author(s): Margaret Rouse, Yvette Francino
+    * grab date: 15-02-2017
+    * post/revision date: February 2015
