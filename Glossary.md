@@ -2,7 +2,7 @@
 
 ***
 ## User Definitions
-**MIGHT CHANGE LATER. Doesnt really make sense to have users, participants, and system admins, they all do the same thing.**
+**MIGHT CHANGE LATER. Doesn't really make sense to have users, participants, and system admins, they all do the same thing.**
 * **User** - A person who uses the app, identified by their username.
     * *Has* a unique username.
 
@@ -60,6 +60,7 @@
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
 * add license information
+* definitions for "use case" and "user story"?
 
 
 ***
