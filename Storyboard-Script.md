@@ -1,3 +1,6 @@
+# Simple Storyboard Script
+The script below describes a generic and simple timeline of a participant's activity on the MoodSwing app. This script and its steps are subject to change.
+***
 1. Angus has just downloaded MoodSwing from his mobile devices application store. He now opens the app on his phone entering the Sign Up page on MoodSwing.
 2. Angus enters in angusauce as his username and presses the Sign Up button. Angus is then taken to the Home activity.
 3. He now wants to post his first Mood Event, so Angus presses the Menu button in the top left corner and opens up the side menu bar. He then presses the +New Mood Event option taking him to the New Mood Event activity.
