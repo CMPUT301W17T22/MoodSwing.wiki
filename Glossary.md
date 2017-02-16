@@ -22,6 +22,8 @@
 
 
 ## App Word Definitions
+* **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
+
 * **Mood History** - The mood events of the participant using the app.
     * *Has* the Mood Events of the participant using the app (can have nothing).
 
@@ -57,8 +59,12 @@
 **To do:**
 * we are using language that says moods are added, not created.
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
-* Add definition for "app".
 
 
 ***
-License Information
+**License Information:**
+
+***
+**References:**
+* **"App" definition** - https://en.wikipedia.org/wiki/Mobile_app
+    * grab date: 15-02-2017
