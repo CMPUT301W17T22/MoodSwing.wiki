@@ -24,8 +24,15 @@
 ## App Word Definitions
 * **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
 
-* **Mood History** - The mood events of the participant using the app.
-    * *Has* the Mood Events of the participant using the app (can have nothing).
+* **Explanation** - Long text description of what caused the mood event.
+    * Intended to be lengthy. Is the size of a paragraph.
+
+* **Location** - The physical location that a Mood Event took place.
+    * The current location of the participant when the Mood Event is created.
+
+* **Mood** - Describes the mood of the participant during a Mood Event.
+    * Chosen from a pre-determined list of moods.
+    * Represented by an emoticon that matches the mood. (Angry, sad, disgusted, etc.)
 
 * **Mood Event** - A unit of info that can be made by a participant that describes a particular instance of how the participant was feeling and why.
     * *Has* a Mood.
@@ -36,24 +43,17 @@
     * *Can Have* a Photograph.
     * *Can Have* a Location.
 
-* **Mood** - Describes the mood of the participant during a Mood Event.
-    * Chosen from a pre-determined list of moods.
-    * Represented by an emoticon that matches the mood. (Angry, sad, disgusted, etc.)
-
-* **Trigger** - Short text description of what triggered the mood event.
-    * Maximum 20 characters in length.
-
-* **Explanation** - Long text description of what caused the mood event.
-    * Intended to be lengthy. Is the size of a paragraph.
-
-* **Social Situation** - The social situation of a Mood Event. 
-    * The number of people around during the Mood Event.
+* **Mood History** - The mood events of the participant using the app.
+    * *Has* the Mood Events of the participant using the app (can have nothing).
 
 * **Photograph** - An image attached to a Mood Event.
     * Under 65536 bytes.
 
-* **Location** - The physical location that a Mood Event took place.
-    * The current location of the participant when the Mood Event is created.
+* **Social Situation** - The social situation of a Mood Event. 
+    * The number of people around during the Mood Event.
+
+* **Trigger** - Short text description of what triggered the mood event.
+    * Maximum 20 characters in length.
 
 ***
 **To do:**
