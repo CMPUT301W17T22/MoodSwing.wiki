@@ -1,3 +1,20 @@
+This page currently includes 9 use cases that describe the basic functions of the MoodSwing app. Use cases 1-4 describe mood events, 4-5 describe requesting and accepting/declining follow requests, and use cases 7-9 describe the viewing of mood events in various forms throughout the app.
+
+Identify actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
+
+These use cases are not final and are subject to change.
+
+1. Add a Mood Event
+2. View a Mood Event
+3. Edit a Mood Event
+4. Delete a Mood Event
+5. Ask to Follow a Participant
+6. Handle a Follow Request
+7. View Mood Feed
+8. View Mood History
+9. View Mood Map
+
+***
 
 Use Case 1 | Add a Mood Event |
 ---------------------|-------------------|
@@ -275,6 +292,3 @@ Related Artifacts||
 Notes| Should the map just close if the location is not found? Or should it just sit there unpopulated? |
 Open Issues||
 <br /><br />
-
-
-Identify actors: https://goo.gl/P7DiQJ, used to brainstorm use cases.
