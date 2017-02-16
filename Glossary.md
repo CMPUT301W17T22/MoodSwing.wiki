@@ -62,9 +62,9 @@
 
 
 ***
-**License Information:**
+## License Information:
 
 ***
-**References:**
+## References:
 * **"App" definition** - https://en.wikipedia.org/wiki/Mobile_app
     * grab date: 15-02-2017
