@@ -2,7 +2,6 @@
 
 **[This](https://github.com/CMPUT301W17T22/MoodSwing/blob/master/doc/MoodSwing%20Storyboard%201.pdf) is the path to the pdf file, please download the file in order to zoom in enough to view the file.**
 
-`<img src="https://docs.google.com/drawings/d/1skeclv7NCs7lVTi9hgPSbKMxyvArc-SQsf5dVuisJBQ/pub?w=13992&amp;h=6558">`
 
 # Simple Storyboard Script
 The script below describes a generic and simple timeline of a participant's activity on the MoodSwing app. It covers a participant logging in, creating a new mood event, following a friend, and seeing that friend's most recent mood event in their mood event feed. This script and its steps are subject to change.
