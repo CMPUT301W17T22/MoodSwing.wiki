@@ -2,11 +2,20 @@
 
 ### Quick Links:
 
-[Slack](https://moodswingapp.slack.com)
+*  [Slack](https://moodswingapp.slack.com)
 
-[Use Cases](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Use-Cases)
+*  [Use Cases](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Use-Cases)
 
-[Storyboard](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Storyboard-with-Script-and-Mock-UI)
+*  [Storyboard Diagram](https://goo.gl/zxKNnL)
 
-[Glossary](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary)
+*  [Storyboard Page](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Storyboard-with-Script-and-Mock-UI)
+
+*  [Glossary](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary)
+
+
+
+
+
+
+
 
