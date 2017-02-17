@@ -2,7 +2,7 @@ This page currently includes 9 use cases that describe the basic functions of th
 
 Identify actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
 
-These use cases are not final and are subject to change.
+These use cases are not final and are subject to change. All changes must be reflected in the Release Plan document.
 
 1. Add a Mood Event
 2. View a Mood Event
