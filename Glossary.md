@@ -75,9 +75,8 @@
 * **User Story** - Captures a description of a software feature from a user-end perspective. The user story describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement.
 
 ***
-## To do:
+## To do (pending class forum response):
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
-* add license information
 
 ***
 ## References:
