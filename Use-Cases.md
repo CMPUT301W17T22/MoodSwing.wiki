@@ -1,6 +1,6 @@
-This page currently includes 9 use cases that describe the basic functions of the MoodSwing app. Use cases 1-4 describe mood events, 4-5 describe requesting and accepting/declining follow requests, and use cases 7-9 describe the viewing of mood events in various forms throughout the app.
+This page currently includes 9 use cases that describe the basic functions of the MoodSwing app. Use cases 1-4 describe mood events, 4-5 describe requesting and accepting/declining follow requests, and use cases 7-9 describe viewing of mood events in various forms throughout the app.
 
-Identify actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
+Identifying actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
 
 These use cases are not final and are subject to change. All changes must be reflected in the Release Plan document.
 
