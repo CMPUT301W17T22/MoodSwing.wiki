@@ -3,15 +3,15 @@
     * TODO: update in rest of Wiki
 
 * What API(s) should we use? Which are we allowed to use?
-    * **A:**
+    * **A:** Any API is fine.
     * TODO:
 
 * Is the participants's own mood displayed in the mood feed? Or just the most recent moods of the participants this participant follows? (assuming the latter)
-    * **A:**
+    * **A:** Post on forum.
     * TODO:
 
 * Can a user filter moods by multiple things at the same time? Ex: can you filter by most recent week AND matching keyword AND emotional state all at once? **IMPORTANT**
-    * **A:**
+    * **A:** 
     * TODO:
 
 * Do users have passwords accounts etc? Do they have to create an account?
@@ -21,4 +21,6 @@
 * Do the filters for the mood feed only display the mood events that apply or do the mood events that apply only come first? (i.e Filter is set to filter by sad mood events so only sad mood events are shown, or are all the sad mood events shown first with the rest underneath?) 
     * **A:**
     * TODO:
+
+
 
