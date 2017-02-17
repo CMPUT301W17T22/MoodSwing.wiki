@@ -1,3 +1,5 @@
+#MoodSwing Storyboard and Mock UI File Location
+This is the path to the png file  MoodSwing/doc/MoodSwing Storyboard.png, please download the file in order to zoom in enough to view its contents. 
 # Simple Storyboard Script
 The script below describes a generic and simple timeline of a participant's activity on the MoodSwing app. It covers a participant logging in, creating a new mood event, following a friend, and seeing that friend's most recent mood event in their mood event feed. This script and its steps are subject to change.
 ***
