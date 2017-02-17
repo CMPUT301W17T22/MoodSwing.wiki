@@ -12,3 +12,6 @@ Any API can be used, minimum is api 18.
 Mood feed: do own moods show up or no? Ken answered the latter where it should be the most recent mood event the participant is permitted to follow. 
 Can you combine filters? Yes, from the forum Filters can be combined. Based on this specification the filtering portion 
 on the story board has been adjusted to meet this requirement. 
+
+Another Note:
+Our TA supervisor says we can put our storyboard and stuff into the doc and have our wiki link it there.
