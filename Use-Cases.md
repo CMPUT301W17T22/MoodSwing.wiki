@@ -23,7 +23,7 @@ Participating Actors | Participant |
 Goal | To Add a New Mood Event  |
 Trigger | The participant chooses the Add Mood Event option |
 Precondition | The participant knows their mood. Optionally, the participant also has a photo, a social situation, a reason why the mood event happened, a trigger for the mood event, and their current location. The participant is also logged in to their account. |
-Postcondition | On success, user sees their mood feed with their new mood event on the top. |
+Postcondition | On success, participant sees their mood feed with their new mood event on the top. |
 ||
 ||
 Basic Flow 1| App opens a form to add a mood, and to optionally add a photo, social situation, reason for the mood event, a trigger for the mood event, and their current location. |
@@ -43,7 +43,7 @@ Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
 ||
 ||
 Qualities| Form for mood entry has appropriate data entry fields. (Map for location, list of moods for mood, etc.) |
-Constraints| There are a limited number of moods a user can pick from. (Potential location constraints.), brief textual explanation is no more than 3 words or 20 characters long.  |
+Constraints| There are a limited number of moods a participant can pick from. (Potential location constraints.), brief textual explanation is no more than 3 words or 20 characters long.  |
 Includes||
 Excludes||
 Related Artifacts||
@@ -64,14 +64,14 @@ Postcondition | On success, mood event details for the selected mood are display
 ||
 ||
 Basic Flow 1| Participant selects a mood event to view more details about. |
-2| App opens a page listing all details of the mood event, including who the mood was created by. Includes options to edit/delete mood event if created by the user. |
+2| App opens a page listing all details of the mood event, including who the mood was created by. Includes options to edit/delete mood event if created by the participant. |
 ||
 ||
 Exceptions||
 ||
 ||
-Qualities| When offline, user is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. |
-Constraints| User must be online to properly view mood events in their entirety. |
+Qualities| When offline, participant is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. |
+Constraints| Participant must be online to properly view mood events in their entirety. |
 Includes||
 Excludes||
 Related Artifacts| EditAMoodEvent, DeleteAMoodEvent. (A participant can edit or delete a mood event after viewing it. |
@@ -92,10 +92,10 @@ Postcondition | On success, the mood event is updated to match the info entered 
 ||
 ||
 Basic Flow 1| Participant chooses to edit a mood event of theirs while they are viewing it. |
-2| App brings user to a screen similar to the AddAMoodEvent screen but it is pre-populated with the information of the mood event chosen to edit. |
-3| User changes the info of the mood event to what they want. |
-4| User chooses to confirm their edits. |
-5| User is returned to the screen viewing the mood event, now with the updated information. |
+2| App brings participant to a screen similar to the AddAMoodEvent screen but it is pre-populated with the information of the mood event chosen to edit. |
+3| Participant changes the info of the mood event to what they want. |
+4| Participant chooses to confirm their edits. |
+5| Participant is returned to the screen viewing the mood event, now with the updated information. |
 ||
 ||
 Exceptions 3.1| Participant adds a photo that is larger than 65536 bytes. |
@@ -189,7 +189,7 @@ Precondition | Participant is logged in to their account. |
 Postcondition | Requesting participant’s request is accepted or denied, and accordingly the requesting participant is able or not able to view the receiving participants mood events. |
 ||
 ||
-Basic Flow 1| App prompts receiving participant with notification of request |
+Basic Flow 1| App prompts receiving participant with notification of request. |
 2| Receiving participant accepts or denies request. |
 3| Upon accept, receiving participant is added to requesting participants following list, and the receiving participant is notified of the request being accepted. |
 4| Upon rejection of request, request is removed. |
@@ -197,7 +197,7 @@ Basic Flow 1| App prompts receiving participant with notification of request |
 ||
 ||
 Exceptions||
-Qualities| Requesting participant is not notified if their request is declined, but is notified if it is accepted.. |
+Qualities| Requesting participant is not notified if their request is declined, but is notified if it is accepted. |
 Constraints||
 Includes||
 Excludes||
@@ -228,7 +228,7 @@ Basic Flow 1| Participant navigates to the Mood Feed. |
 ||
 Exceptions||
 Qualities| Mood events are sorted by date and time in reverse chronological order, with the most recent being first. Mood Events can be filtered to only show results in the past week. Mood Events can be filtered to only show results with a specific emotional state. Mood Events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant is not following any other participant's, an appropriate message is displayed. |
-Constraints| Participant’s own most recent mood is not displayed, and only participants that have accepted the user’s follow request have their most recent moods displayed. |
+Constraints| Participant’s own most recent mood is not displayed, and only participants that have accepted the requesting participant’s follow request have their most recent moods displayed. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -281,11 +281,11 @@ Basic Flow 1| Participant navigates to the map of mood events. |
 ||
 ||
 Exceptions 2| Participant’s location is not found. |
-2.1| Application notifies user of error and closes mood map. |
+2.1| Application notifies participant of error and closes mood map. |
 ||
 ||
 Qualities| App shows emotional states and usernames (if applicable) of mood events nearby. App loads appropriate mood events within 5 seconds. App should be able to recognize when there are no mood events on the map and display an appropriate message. |
-Constraints| All emotional states shown must have locations attached. User must have all required location services enabled and working to view map. |
+Constraints| All emotional states shown must have locations attached. Participant must have all required location services enabled and working to view map. |
 Includes||
 Excludes||
 Related Artifacts||
