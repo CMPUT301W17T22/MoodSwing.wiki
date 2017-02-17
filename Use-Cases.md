@@ -4,6 +4,7 @@ Identify actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
 
 These use cases are not final and are subject to change. All changes must be reflected in the Release Plan document.
 
+## Table of Contents  
 1. Add a Mood Event
 2. View a Mood Event
 3. Edit a Mood Event
