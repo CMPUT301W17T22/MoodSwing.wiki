@@ -29,7 +29,7 @@ Postcondition | On success, participant sees their mood feed with their new mood
 Basic Flow 1| App opens a form to add a mood, and to optionally add a photo, social situation, reason for the mood event, a trigger for the mood event, and their current location. |
 2| Participant adds the information they want to the form. |
 3| Participant presses Confirm button when they are done. |
-4| App adds mood event to the app model. |
+4| App adds mood event to the app model with appropriate emoticons and view. |
 5| Participant is returned to their mood feed. |
 ||
 ||
@@ -42,7 +42,7 @@ Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
 3.1| App returns to and remains on step 2 until the participant either adds a mood or cancels. |
 ||
 ||
-Qualities| Form for mood entry has appropriate data entry fields. (Map for location, list of moods for mood, etc.) |
+Qualities| Form for mood entry has appropriate data entry fields. (Map for location, list of moods for mood, etc.). If participant is offline, mood event will be synchronized once connectivity is established. |
 Constraints| There are a limited number of moods a participant can pick from. (Potential location constraints.), brief textual explanation is no more than 3 words or 20 characters long.  |
 Includes||
 Excludes||
@@ -58,8 +58,8 @@ Use Case 2 | View A Mood Event |
 Use Case Name | ViewAMoodEvent |
 Participating Actors | Participant |
 Goal | Participant views more details of the mood event. This includes all the optional details of a mood event. |
-Trigger | Participant choose a mood event  from a mood history or their mood feed.  |
-Precondition | Participant knows what mood event they would like to see more details about, and they are logged in. |
+Trigger | Participant choose a mood event from a mood history or their mood feed.  |
+Precondition | Participant knows what mood event they would like to see more details about, they are logged in, and there must be a mood event to choose. |
 Postcondition | On success, mood event details for the selected mood are displayed. Edit and delete options are displayed if the mood event is owned by the participant. |
 ||
 ||
@@ -71,7 +71,7 @@ Exceptions||
 ||
 ||
 Qualities| When offline, participant is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. |
-Constraints| Participant must be online to properly view mood events in their entirety. |
+Constraints| Participant must be online to properly view mood events in their entirety. Participant will not view edit or delete buttons if they are not creators of the Mood Event selected.|
 Includes||
 Excludes||
 Related Artifacts| EditAMoodEvent, DeleteAMoodEvent. (A participant can edit or delete a mood event after viewing it. |
@@ -129,15 +129,17 @@ Precondition | Participant is viewing a mood event they created and chooses to d
 Postcondition | On success, participant is returned to whichever view they selected to view a mood event from with confirmation message of deletion. |
 ||
 ||
-Basic Flow 1| Participant is prompted with a message asking to confirm that they want to delete. |
-2| If participant cancels the deletion, they are returned to the view details screen for that mood event. |
-3| If participant confirms the deletion, the app deletes the mood event. |
-4| Upon successful completion of 3, the participant is returned to the screen they selected to view the mood event from. |
-5| A confirmation message appears notifying participant of successful deletion.|
+Basic Flow 1| Participant is viewing more details of a Mood Event they created.
+2| Participant selects to delete the mood event.
+3| Participant is prompted with a message asking to confirm that they want to delete. |
+4| If participant cancels the deletion, they are returned to the view details screen for that mood event. |
+5| If participant confirms the deletion, the app deletes the mood event. |
+6| Upon successful completion of 3, the participant is returned to the screen they selected to view the mood event from. |
+7| A confirmation message appears notifying participant of successful deletion.|
 ||
 ||
 Qualities| If disconnected from the internet after viewing a mood event, information is saved and synchronized once participant gains connectivity. |
-Constraints| |
+Constraints| Participants can only delete Mood Events they created.|
 Includes||
 Excludes||
 Related Artifacts||
