@@ -4,7 +4,6 @@ This is a living document and will be updated as the project proceeds.
 The following use cases and user stories should be completed for project part 4:
 * **Use Case 1** - Add Mood Event
     * including considerations for offline synchronization.
-    * depending on the complexity of offline synchronization it may be completed before or after the half-way point.
 * **Use Case 2** - View a Mood Event
 * **Use Case 3** - Edit a Mood Event
 * **Use Case 4** - Delete a Mood Event
