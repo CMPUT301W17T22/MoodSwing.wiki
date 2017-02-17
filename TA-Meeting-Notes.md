@@ -8,6 +8,7 @@ Chris: Worked with peter on use cases and glossary and other wiki formatting.
 Omer: Looking over everything.
 
 Other Notes: 
-Any api can be used, minimum is api 18.
-Mood feed: do own moods show up or no? It should also show up but ask ken to confirm.
-Can you combine filters? (ASK KEN)
+Any API can be used, minimum is api 18.
+Mood feed: do own moods show up or no? Ken answered the latter where it should be the most recent mood event the participant is permitted to follow. 
+Can you combine filters? Yes, from the forum Filters can be combined. Based on this specification the filtering portion 
+on the story board has been adjusted to meet this requirement. 
