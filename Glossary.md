@@ -1,8 +1,8 @@
 # Welcome to the MoodSwing Glossary!
 
-***
-## General Rules
-* MoodSwing is one word with innercaps. **MoodSwing**, not Mood Swing, not Moodswing, not moodswing, not mood swing, not Mood_Swing, not Mood_swing, not Mood-Swing.
+## General Rules for the Wiki
+* MoodSwing is one word with innercaps. It is **MoodSwing**, not Mood Swing, not Moodswing, not moodswing, not mood swing, not Mood_Swing, not Mood_swing, not Mood-Swing.
+
 * All user definitions and app definitions are to be lower case and separated by a space when referred to in text. Example: "The participant creates a new mood event and selects their desired location, photograph, emotional state, and mood rating." In this glossary, they are uppercase because they are titles which is okay. They are allowed to have innercaps in code only.
 
 
@@ -30,7 +30,6 @@
     * *Can Have* a trigger.
     * *Can Have* an explanation.
     * *Can Have* a social situation.
-    * *Can Have* a mood rating.
     * *Can Have* a photograph.
     * *Can Have* a location.
 
@@ -47,9 +46,6 @@
 * **Social Situation** - The social situation of a Mood Event. 
     * The number of people around during the Mood Event.
 
-* **Mood Rating** - Describes the severity of the mood event.
-    * A number from 1-10. 
-
 * **Photograph** - An image attached to a Mood Event.
     * Under 65536 bytes.
 
@@ -60,12 +56,20 @@
     * Requesting participant must receive confirmation from receiving participant.
 
 * **Mood History** - The mood events of the participant using the app.
-    * *Has* the Mood Events of the participant using the app (can have nothing).
+    * *Has* the mood events of the participant using the app (can have nothing).
     * Allows a participant to view their past mood events.
 
-* **Mood Feed** -
+* **Mood Feed** - A participant's view of the most recent mood events of who they are following.
+    * Displays only partial information of each mood event.
+    * Can be filtered by most recent within a week, or mood events of a particular emotional state, or by a keyword contained in the mood event's trigger or explanation text.
 
-* **Mood Map** - 
+* **Mood History** - A participant's view of their own past mood events.
+    * Displays only partial information of each mood event.
+    * Can be filtered by most recent within a week, or mood events of a particular emotional state, or by a keyword contained in the mood event's trigger or explanation text.
+
+* **Mood Map** - A method of viewing mood events that represents mood events as pins on a location map with the location of the mood event being accurately placed on the map.
+    * Displays limited information of each mood event.
+    * Is the appropriate color for the emotional state of the mood event.
 
 ## Wiki Word Definitions
 * **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
@@ -87,10 +91,11 @@
 * https://www.psychologytoday.com/blog/fulfillment-any-age/201205/the-complete-guide-understanding-your-emotions
 * http://www.how-to-meditate.org/
 * https://www.somaticvision.com/products
+* https://www.dartmouth.edu/~healthed/
 
 ***
-## To do (pending class forum response):
-* add mood feed with user's mood and other users' moods (described as mood following list in description)
+## To do:
+
 
 ***
 ## References:
