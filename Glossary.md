@@ -18,7 +18,9 @@
     * *Is a* Participant.
 * **Receiving Participant** - A participant who is receiving a follow request from another (requesting) participant.
     * *Is a* Participant.
-* **Follower** - A participant who is following another participant. This other participant is usually specified when talked about. 
+* **Following Participant** - A participant who is following a followed participant. This means the following participant receives mood events in their mood feed and mood map from the followed participant.
+    * *Is a* Participant.
+* **Followed Participant** - A participant who is being followed by a following participant. They do not receive mood events from the following participant, unless they follow them back.
     * *Is a* Participant.
 
 ***
@@ -28,7 +30,6 @@
     * *Has* an emotional state.
     * *Has* a date (the current date upon creation).
     * *Can Have* a trigger.
-    * *Can Have* an explanation.
     * *Can Have* a social situation.
     * *Can Have* a photograph.
     * *Can Have* a location.
@@ -38,10 +39,7 @@
     * Represented by an emoticon and color that matches the mood. (Angry, sad, disgusted, etc.)
 
 * **Trigger** - Short text description of what triggered the mood event.
-    * Maximum 20 characters or three words in length.
-
-* **Explanation** - Long text description of what caused the mood event.
-    * Intended to be lengthy. Is the size of a paragraph.
+    * No more than 20 characters or 3 words.
 
 * **Social Situation** - The social situation of a Mood Event. 
     * The number of people present at the time of the Mood Event.
