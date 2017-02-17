@@ -1,13 +1,16 @@
 This is a living document and will be updated as the project proceeds.
 
 ## Half-Way Prototype
-The following use cases and user stories should be completed for project part 4:
+The following use cases and functionalities should be completed for project part 4:
+* User login and account info storage.
+* Construction of MVC structure.
 * **Use Case 1** - Add Mood Event
     * including considerations for offline synchronization.
 * **Use Case 2** - View a Mood Event
 * **Use Case 3** - Edit a Mood Event
 * **Use Case 4** - Delete a Mood Event
 * **Use Case 8** - View Mood History
+    * including filtering options.
 
 ***
 
@@ -16,6 +19,7 @@ The following use cases and user stories should be completed for project part 5:
 * **Use Case 5** - Ask to Follow a Participant
 * **Use Case 6** - Handle a Follow Request
 * **Use Case 7** - View Mood Feed
+    * including filtering options.
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
 * **"Wow" feature** - TBD
