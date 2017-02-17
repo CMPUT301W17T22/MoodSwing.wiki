@@ -19,8 +19,8 @@
     * TODO: Decide on no passwords or unique hash.
 
 * Do the filters for the mood feed only display the mood events that apply or do the mood events that apply only come first? (i.e Filter is set to filter by sad mood events so only sad mood events are shown, or are all the sad mood events shown first with the rest underneath?) 
-    * **A:**
-    * TODO: Post on forum.
+    * **A:** Only mood events that apply.
+    * TODO: 
 
 
 
