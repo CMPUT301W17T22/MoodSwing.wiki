@@ -16,6 +16,7 @@ The following use cases and functionalities should be completed for project part
 
 ## Final Prototype ##
 The following use cases and user stories should be completed for project part 5:
+* Image size regulation/re-sizing
 * **Use Case 5** - Ask to Follow a Participant
 * **Use Case 6** - Handle a Follow Request
 * **Use Case 7** - View Mood Feed
