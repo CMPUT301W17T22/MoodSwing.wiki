@@ -75,6 +75,20 @@
 * **User Story** - Captures a description of a software feature from a user-end perspective. The user story describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement.
 
 ***
+## Links to Related or Competitive Products
+* https://twitter.com/
+* https://www.facebook.com/
+* http://www.moodpanda.com/OnlineMoodTracker.aspx
+* http://www.emotiontracker.fi/
+* http://www.healthyplace.com/mood-journal/
+* https://www.moodtracker.com/
+
+## Useful Informational Links
+* https://www.psychologytoday.com/blog/fulfillment-any-age/201205/the-complete-guide-understanding-your-emotions
+* http://www.how-to-meditate.org/
+* https://www.somaticvision.com/products
+
+***
 ## To do (pending class forum response):
 * add mood feed with user's mood and other users' moods (described as mood following list in description)
 
