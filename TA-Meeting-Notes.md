@@ -1,4 +1,4 @@
-#TA MEETING 1
+#TA MEETING 1. 2/16/2017
 What did we do up until today:
 
 Brandon - Story board, created main dialogue, wrote script for mock UI Brandon and Henry almost finished the script following storyboard. 
