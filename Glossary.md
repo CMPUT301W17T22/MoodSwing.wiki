@@ -14,9 +14,9 @@
     * *Is a* User.
     * *Can* Add a mood event to their mood history.
     * *Can* View a mood event.
-* **Requesting Participant** - A participant who is requesting to follow a receiving participant.
+* **Requesting Participant** - A participant who is requesting to follow a (receiving) participant.
     * *Is a* Participant.
-* **Receiving Participant** - A participant who is receiving a follow request from a requesting participant.
+* **Receiving Participant** - A participant who is receiving a follow request from another (requesting) participant.
     * *Is a* Participant.
 * **Follower** - A participant who is following another participant. This other participant is usually specified when talked about. 
     * *Is a* Participant.
@@ -24,7 +24,7 @@
 ***
 
 ## App Word Definitions
-* **Mood Event** - A unit of info that can be made by a participant that describes a particular instance of how the participant was feeling and why.
+* **Mood Event** - A unit of information that can be created by a participant describing a particular instance of how the participant is feeling and why.
     * *Has* an emotional state.
     * *Has* a date (the current date upon creation).
     * *Can Have* a trigger.
@@ -33,7 +33,7 @@
     * *Can Have* a photograph.
     * *Can Have* a location.
 
-* **Emotional State** - Describes the mood of the participant during a mood event.
+* **Emotional State** - Describes the mood of a participant.
     * Chosen from a pre-determined list of moods.
     * Represented by an emoticon and color that matches the mood. (Angry, sad, disgusted, etc.)
 
@@ -44,7 +44,7 @@
     * Intended to be lengthy. Is the size of a paragraph.
 
 * **Social Situation** - The social situation of a Mood Event. 
-    * The number of people around during the Mood Event.
+    * The number of people present at the time of the Mood Event.
 
 * **Photograph** - An image attached to a Mood Event.
     * Under 65536 bytes.
@@ -55,21 +55,21 @@
 * **Follow/Following** - Choosing to receive updates about mood events from a given user.
     * Requesting participant must receive confirmation from receiving participant.
 
-* **Mood History** - The mood events of the participant using the app.
-    * *Has* the mood events of the participant using the app (can have nothing).
+* **Mood History** - The past mood events of the participant using the app.
+    * *Has* the past mood events of the participant using the app (can be empty).
     * Allows a participant to view their past mood events.
 
-* **Mood Feed** - A participant's view of the most recent mood events of who they are following.
-    * Displays only partial information of each mood event.
-    * Can be filtered by most recent within a week, or mood events of a particular emotional state, or by a keyword contained in the mood event's trigger or explanation text.
+* **Mood Feed** - A participant's view of the most recent mood events of the participants they are following.
+    * Displays only partial information for each mood event.
+    * Can be filtered by most recent (within a week), emotional state, or by a keyword contained in the mood event's trigger or explanation text.
 
 * **Mood History** - A participant's view of their own past mood events.
     * Displays only partial information of each mood event.
     * Can be filtered by most recent within a week, or mood events of a particular emotional state, or by a keyword contained in the mood event's trigger or explanation text.
 
-* **Mood Map** - A method of viewing mood events that represents mood events as pins on a location map with the location of the mood event being accurately placed on the map.
-    * Displays limited information of each mood event.
-    * Is the appropriate color for the emotional state of the mood event.
+* **Mood Map** - A geographic view of mood events which represents mood events' locations as pins on a map.
+    * Displays limited information for each mood event.
+    * Pins are the designated color for the emotional state of the mood event.
 
 ## Wiki Word Definitions
 * **App** - An app is a software application designed to run on mobile devices such as smartphones and tablet computers.
