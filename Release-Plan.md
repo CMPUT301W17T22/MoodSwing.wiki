@@ -6,7 +6,6 @@ The following use cases and user stories should be completed for project part 4:
 * **Use Case 2** - View a Mood Event
 * **Use Case 3** - Edit a Mood Event
 * **Use Case 4** - Delete a Mood Event
-* **Use Case 7** - View Mood Feed
 * **Use Case 8** - View Mood History
 
 ***
@@ -15,6 +14,7 @@ The following use cases and user stories should be completed for project part 4:
 The following use cases and user stories should be completed for project part 5:
 * **Use Case 5** - Ask to Follow a Participant
 * **Use Case 6** - Handle a Follow Request
+* **Use Case 7** - View Mood Feed
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
 * **"Wow" feature** - TBD
