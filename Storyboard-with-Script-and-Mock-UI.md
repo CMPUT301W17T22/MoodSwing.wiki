@@ -1,5 +1,5 @@
 #MoodSwing Storyboard and Mock UI File Location
-This is the path to the png file  MoodSwing/doc/MoodSwing Storyboard.png, please download the file in order to zoom in enough to view its contents. 
+This is the path to the png file:  MoodSwing/doc/MoodSwing Storyboard.png, please download the file in order to zoom in enough to view the file. The Google Drawings version is more readable:
 
 **The high quality zoomable original Google Drawings Storyboard is available [here](https://goo.gl/zxKNnL).**
 
