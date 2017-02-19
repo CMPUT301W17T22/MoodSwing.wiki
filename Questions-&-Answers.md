@@ -1,8 +1,8 @@
 ## Current Questions
 
 * When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
-    * **A:** 
-    * Status: Posted on forum.
+    * **A:** blocking is not required but can be added as a WOW feature
+    * TODO:
 
 * Is the participants's own mood displayed in the mood feed? Or just the most recent moods of the participants this participant follows? (assuming the latter)
     * **A:** 
