@@ -13,3 +13,14 @@ END EXAMPLE
 
 # Meeting Notes
 
+## 2/20/2017. Chris, Henry, Brandon, Peter.
+
+Fred did a lot of work on the code base and unit testing.
+
+Peter's .dia doesnt work. Chris and Henry will work on the UML diagrams on .dia, can meet together tomorrow.
+Brandon and Peter will work on unit testing for now. Fred can join them when he returns from vacation and Omer can probably join Henry and Chris. 
+
+We should make a unit testing branch. UML stuff can be done straight on master. Be careful when working on
+the master branch. 
+
+We can reconvene in two days once some work is done. 
