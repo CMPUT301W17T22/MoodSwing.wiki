@@ -23,4 +23,6 @@ Brandon and Peter will work on unit testing for now. Fred can join them when he 
 We should make a unit testing branch. UML stuff can be done straight on master. Be careful when working on
 the master branch. 
 
-We can reconvene in two days once some work is done. 
+We can reconvene in two days once some work is done.
+
+ElasticSearch
