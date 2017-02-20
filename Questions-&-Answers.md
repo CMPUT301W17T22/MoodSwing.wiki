@@ -1,5 +1,7 @@
 ## Current Questions
 
+* ElasticSearch
+
 * When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
     * **A:** blocking is not required but can be added as a WOW feature
     * TODO:
