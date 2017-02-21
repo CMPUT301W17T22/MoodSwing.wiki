@@ -11,7 +11,8 @@
 * **User** - A person who uses the app, identified by their username.
     * *Has* a unique username.
 * **Participant** - An end user of the app. Someone who uses the general functions of the app.
-    * *Is a* User.
+    * *Is a* user.
+    * *Has a* mood history.
     * *Can* Add a mood event to their mood history.
     * *Can* View a mood event.
 * **Requesting Participant** - A participant who is requesting to follow a (receiving) participant.
