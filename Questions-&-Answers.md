@@ -1,5 +1,9 @@
 ## Current Questions
 
+* For the "within the last week" filter on the mood map, if a single user has more than one mood event within the last week, is the filter supposed to grab multiple events from the same user within the week? Or just the most recent event from the user in the last week?
+    * **A:**
+    * TODO: Ask question on forums.
+
 * ElasticSearch
 
 * When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
