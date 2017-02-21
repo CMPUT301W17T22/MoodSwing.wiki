@@ -11,14 +11,15 @@ The following use cases and functionalities should be completed for project part
 * **Use Case 4** - Delete a Mood Event
 * **Use Case 8** - View Mood History
     * including filtering options.
+* **Use Case 5** - Ask to Follow a Participant
+* **Use Case 6** - Handle a Follow Request
 
 ***
 
 ## Final Prototype ##
 The following use cases and user stories should be completed for project part 5:
 * Image size regulation/re-sizing
-* **Use Case 5** - Ask to Follow a Participant
-* **Use Case 6** - Handle a Follow Request
+* Implementation of location and picture in MoodEvent may be left for the Final Prototype.
 * **Use Case 7** - View Mood Feed
     * including filtering options.
 * **Use Case 9** - View Mood Map
