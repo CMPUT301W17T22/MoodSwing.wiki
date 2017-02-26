@@ -51,6 +51,9 @@
 * **Location** - The physical location that a mood event took place.
     * The current location of the participant when the mood event is created.
 
+* **Marker** - A visual representation of a mood displayed on a map.
+    * Appearance corresponds to the type of mood.
+
 * **Follow/Following** - Choosing to receive updates about mood events from a given user.
     * Requesting participant must receive confirmation from receiving participant.
 
