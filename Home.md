@@ -1,5 +1,7 @@
 ## Welcome to the MoodSwing wiki!
 
+
+
 ### Quick Links:
 
 
@@ -17,9 +19,9 @@
 *  [Glossary](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary)
 
 
+***
 
-
-
+Next meeting: Monday Feb 27, 5pm, Cameron Library 1-21 
 
 
 
