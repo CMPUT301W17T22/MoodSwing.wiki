@@ -21,7 +21,7 @@
 
 ***
 
-Next meeting: Monday Feb 27, 5pm, Cameron Library 1-21 
+**Next meeting**: Monday Feb 27, 5pm, Cameron Library 1-21 
 
 
 
