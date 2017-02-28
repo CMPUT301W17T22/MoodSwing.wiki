@@ -1,6 +1,6 @@
 #MoodSwing Storyboard and Mock UI File Location
 
-**[This](https://github.com/CMPUT301W17T22/MoodSwing/blob/master/doc/MoodSwing%20Storyboard%201.pdf) is the path to the pdf file, please download the file in order to zoom in enough to view the file.**
+**The UI Mock Up file can be viewed [here](https://github.com/CMPUT301W17T22/MoodSwing/blob/master/doc/MoodSwing%20UI%20Mock%20Up.pdf) and  the Storyboard [here](https://github.com/CMPUT301W17T22/MoodSwing/blob/master/doc/MoodSwing%20Storyboard.pdf), please download pdf files to zoom and view properly**
 
 
 # Simple Storyboard Script
