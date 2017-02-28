@@ -43,3 +43,39 @@ Discussed some functionality as a group.
 
 Start of Project Part 4.
 
+Discussion of what we did. Making sure everyone understands the UML and MVC structure.
+Custom pins, would go MoodEvent.getPin(). On the map view you would see the mood events custom pin, that displays the emoticon.
+
+Everyone needs to do code documentation (issue 11), test cases (issue 12), if a method you need for your issue overlaps with someone else please coordinate with them so we dont encounter merge problems. Chris and Henry please keep the UML updated. If something differs from the UML please place a note on the Object Oriented design issue about it.
+
+For using separate APIs or libraries please put references to where they are from and their references in their primary Javadoc and onto the references page on the wiki.
+
+We should group use cases together.
+
+There might be an issue of differentiating widgets between activities, we should keep an eye on this.
+Don't be afraid of having long variable names for widgets, the more specific the better.
+
+We should make a dummy main activity that just go to specific activities so we can do things in the order we want first.
+
+Chris: User login stuff. Is free this week. MVC backend.
+
+Everyone else is pretty busy this week.
+
+Omer will come in after Friday and help Chris on the user login stuff, Peter can help.
+
+Priorities Chronological:
+1. User Login 
+2. Follower/Following
+3. Add Mood Event
+4. View Mood History
+5. View Mood Event
+6. Mood Feed
+7. Mood Map
+
+Make sure that while working on the same use case not to do the same thing. 
+
+How do we store images onto ElasticSearch?
+
+Next meeting in lab on Thursday. We will see where we are then and continue. TA feedback is mostly on release plan, which we have internally addressed.
+
+Superclass follower/following list, to combine similar traits.
