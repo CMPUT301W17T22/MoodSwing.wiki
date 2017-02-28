@@ -39,3 +39,7 @@ Peter and Brandon planned and built unit tests for all of the model classes we h
 
 Discussed some functionality as a group. 
 
+## 2/27/2017. Fred, Brandon, Omer, Peter, Chris, Henry.
+
+Start of Project Part 4.
+
