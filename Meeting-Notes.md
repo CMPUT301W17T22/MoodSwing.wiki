@@ -64,6 +64,7 @@ Everyone else is pretty busy this week.
 Omer will come in after Friday and help Chris on the user login stuff, Peter can help.
 
 Priorities Chronological:
+
 1. User Login 
 2. Follower/Following
 3. Add Mood Event
