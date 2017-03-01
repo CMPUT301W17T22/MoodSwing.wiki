@@ -2,27 +2,32 @@ This is a living document and will be updated as the project proceeds.
 
 ## Half-Way Prototype
 The following use cases and functionalities should be completed for project part 4:
+#### Feb 27 - Mar 6
 * User login and account info storage.
 * Construction of MVC structure.
+* **Use Case 5** - Ask to Follow a Participant
+* **Use Case 6** - Handle a Follow Request
+#### Mar 6 - Mar 13
 * **Use Case 1** - Add Mood Event
-    * including considerations for offline synchronization.
+    * considerations for offline synchronization will be handled in the final prototype
 * **Use Case 2** - View a Mood Event
 * **Use Case 3** - Edit a Mood Event
 * **Use Case 4** - Delete a Mood Event
 * **Use Case 8** - View Mood History
     * including filtering options.
-* **Use Case 5** - Ask to Follow a Participant
-* **Use Case 6** - Handle a Follow Request
 
 ***
 
 ## Final Prototype ##
 The following use cases and user stories should be completed for project part 5:
-* Image size regulation/re-sizing
-* Implementation of location and picture in MoodEvent may be left for the Final Prototype.
-* **Use Case 7** - View Mood Feed
-    * including filtering options.
+#### Mar 13 - Mar 20
+* Implementation of location and picture in MoodEvent.
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
+#### Mar 20 - Mar 27
+* Image size regulation/re-sizing
+* **Use Case 7** - View Mood Feed
+    * including filtering options.
+#### Mar 27 - April 3
 * **"Wow" feature** - TBD
     * API will likely need researching before project part 4 is reached.
