@@ -3,10 +3,10 @@ This is a living document and will be updated as the project proceeds.
 ## Half-Way Prototype
 The following use cases and functionalities should be completed for project part 4:
 #### Feb 27 - Mar 6
-* User login and account info storage.
-* Construction of MVC structure.
-* **Use Case 5** - Ask to Follow a Participant
-* **Use Case 6** - Handle a Follow Request
+* User login and account info storage. (Chris, Omer, Peter)
+* Construction of MVC structure. (Chris, Omer, Peter)
+* **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter)
+* **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter)
 
 #### Mar 6 - Mar 13
 * **Use Case 1** - Add Mood Event
