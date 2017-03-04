@@ -1,6 +1,6 @@
 ## Welcome to the MoodSwing wiki!
 
-
+To keep up to date on the most recent project goings-on, please read the most recent meeting notes.
 
 ### Quick Links:
 
