@@ -90,3 +90,5 @@ There will be a merge conflict between the Master and the MVCClasses branch when
 From now on, changes should be made to the MVCClasses branch or to a branch made from the MVCClasses branch.
 
 Also, please make sure to add the Jest droid snapshot to your file dependencies. The snapshot is already in the src/include folder. To do this, in Android Studio, go to Project Structure -> App -> Dependencies -> + -> Add File Dependency -> Choose src/include/jest_droid_snapshot.jar. (The name is not jest_droid_snapshot, but the file is there and you get the idea.) Without doing this, the Jest stuff will not work.
+
+Chris forgot that he doesn't have Android Studio on his laptop, and probably will go home to work.
