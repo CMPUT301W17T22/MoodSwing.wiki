@@ -80,3 +80,13 @@ How do we store images onto ElasticSearch?
 Next meeting in lab on Thursday. We will see where we are then and continue. TA feedback is mostly on release plan, which we have internally addressed.
 
 Superclass follower/following list, to combine similar traits.
+
+## 3/4/2017. Brandon, Chris, Henry (Peter might show up?).
+
+Brandon + Henry are working on the MainActivity.
+
+There will be a merge conflict between the Master and the MVCClasses branch when we merge. Fred changed the functionality of the following/follower list into one ApprovalList class. The implementation looks good but the changes were made to the old master branch, so the merge will conflict.
+
+From now on, changes should be made to the MVCClasses branch or to a branch made from the MVCClasses branch.
+
+Also, please make sure to add the Jest droid snapshot to your file dependencies. The snapshot is already in the src/include folder. To do this, in Android Studio, go to Project Structure -> App -> Dependencies -> + -> Add File Dependency -> Choose src/include/jest_droid_snapshot.jar. (The name is not jest_droid_snapshot, but the file is there and you get the idea.) Without doing this, the Jest stuff will not work.
