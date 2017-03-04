@@ -94,3 +94,6 @@ Also, please make sure to add the Jest droid snapshot to your file dependencies.
 Chris forgot that he doesn't have Android Studio on his laptop, and probably will go home to work.
 
 Henry and Chris will probably meet up on Friday to update the UML and storyboard to the changes.
+
+UPDATE: We ran into some issues with the tool bar not properly displaying what is wanted. Will do some more research/work
+at home
