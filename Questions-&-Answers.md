@@ -1,7 +1,7 @@
 ## Current Questions
 
 * For posting things to the 301 ElasticSearch server, do we need to create our own Index, or is there one already assigned to our group? If we do have to create our own Index, does this need to be done within the scope of our app? 
-    * **A: **
+    * **A:**
     * TODO: Ask question on forums.
 
 * For the "within the last week" filter on the mood map, if a single user has more than one mood event within the last week, is the filter supposed to grab multiple events from the same user within the week? Or just the most recent event from the user in the last week?
