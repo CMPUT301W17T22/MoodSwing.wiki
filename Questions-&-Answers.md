@@ -1,14 +1,12 @@
 ## Current Questions
 
+* For posting things to the 301 ElasticSearch server, do we need to create our own Index, or is there one already assigned to our group? If we do have to create our own Index, does this need to be done within the scope of our app? 
+    * **A: **
+    * TODO: Ask question on forums.
+
 * For the "within the last week" filter on the mood map, if a single user has more than one mood event within the last week, is the filter supposed to grab multiple events from the same user within the week? Or just the most recent event from the user in the last week?
     * **A:**
     * TODO: Ask question on forums.
-
-* ElasticSearch
-
-* When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
-    * **A:** blocking is not required but can be added as a WOW feature
-    * TODO:
 
 * Is the participants's own mood displayed in the mood feed? Or just the most recent moods of the participants this participant follows? (assuming the latter)
     * **A:** 
@@ -24,7 +22,10 @@
 
 ## Answered Questions
 
-* **Q:** Can you only add your current locations or other locations as well?
+* When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
+    * **A:** blocking is not required but can be added as a WOW feature
+
+* Can you only add your current locations or other locations as well?
     * **A:** Current location and only to a mood event the participant created.
 
 * What API(s) should we use? Which are we allowed to use?
