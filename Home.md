@@ -21,7 +21,7 @@
 
 ***
 
-**Next meeting**: In class March 2, 2017. 5pm ETLC 5-013. 
+**Next meeting**: Monday March 6, 2017. 5pm. 
 
 
 
