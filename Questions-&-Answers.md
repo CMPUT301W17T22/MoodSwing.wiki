@@ -1,9 +1,5 @@
 ## Current Questions
 
-* For posting things to the 301 ElasticSearch server, do we need to create our own Index, or is there one already assigned to our group? If we do have to create our own Index, does this need to be done within the scope of our app? 
-    * **A:**
-    * TODO: Ask question on forums.
-
 * For the "within the last week" filter on the mood map, if a single user has more than one mood event within the last week, is the filter supposed to grab multiple events from the same user within the week? Or just the most recent event from the user in the last week?
     * **A:**
     * TODO: Ask question on forums.
@@ -21,6 +17,9 @@
     * TODO: Decide on no passwords or unique hash.
 
 ## Answered Questions
+
+* For posting things to the 301 ElasticSearch server, do we need to create our own Index, or is there one already assigned to our group? If we do have to create our own Index, does this need to be done within the scope of our app? 
+    * **A:** Ken said we should create our own index ahead of time to use on the app. Our index will be cmput301w17t22, as suggested by Ken.
 
 * When a follow request is denied - is it possible for the requester to re-request? Or should we have 2 option, 1 for deny and 1 for block (blocking future requests)?
     * **A:** blocking is not required but can be added as a WOW feature
