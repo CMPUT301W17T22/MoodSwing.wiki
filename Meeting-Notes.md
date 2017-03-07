@@ -108,3 +108,11 @@ We should make our own index and then we can post to it for elasticsearch. Chris
 
 Master can be like the master production build. UAT branch is whatever we're working on that week. Unit Testing is done.  MVC branch was worked on by Brandon/Henry, but we will be finished working on it. 
 <b>Work can now be done on UAT (or a new branch if needed). </b>
+
+Follower/following have been combined into one class ApprovalList.
+
+Login stuff is basically done, sidebar list still needs to be done, then we need add new mood event, view mood history, view mood feed, follower/following.
+Peter doing add mood event, helping Henry with follower/following, Brandon does listview for mood feed and finish sidebar. 
+We should have a day where we all get together and meet. Peter is free to meet up with people throughout the week to help. Omer is free for a few days.  
+
+Plan to meet up on Saturday. If you want to meet up and work then just post in the chat. 
