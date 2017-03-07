@@ -97,3 +97,14 @@ Henry and Chris will probably meet up on Friday to update the UML and storyboard
 
 UPDATE: We ran into some issues with the tool bar not properly displaying what is wanted. Will do some more research/work
 at home
+
+## 3/6/2017. Fred, Brandon, Omer, Peter, Chris, Henry.
+
+Tool bar still doesn't work. There is a toolbar widget you can use that's on there, but the current one used doesn't stick to the top. Brandon & co will keep on working on that and then try and get it so that you can navigate. 
+
+Henry is pretty busy this week, but will be freer after Thursday. Omer will also be freer towards the end of this week. 
+
+We should make our own index and then we can post to it for elasticsearch. Chris has made one and is trying to get it working. Other than that, the login stuff should basically be done. 
+
+Master can be like the master production build. UAT branch is whatever we're working on that week. Unit Testing is done.  MVC branch was worked on by Brandon/Henry, but we will be finished working on it. 
+<b>Work can now be done on UAT (or a new branch if needed). </b>
