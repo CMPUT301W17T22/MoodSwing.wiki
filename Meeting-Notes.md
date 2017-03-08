@@ -116,3 +116,11 @@ Peter doing add mood event, helping Henry with follower/following, Brandon does 
 We should have a day where we all get together and meet. Peter is free to meet up with people throughout the week to help. Omer is free for a few days.  
 
 Plan to meet up on Saturday. If you want to meet up and work then just post in the chat. 
+
+## 3/7/2017. Omer, Peter, Chris.
+
+Okay so things got pretty messed up. We discovered an issue today that took the entire time to resolve. It had to do with the number of library dependencies, we had about 77. Because of the number of libraries, our app wouldnt build without requiring a memory override. To fix this, we changed the google play services library to just be the google play services maps library, as the general services library included too many smaller libraries. We are still probably pretty close to having too many libraries, so please be careful when adding new dependencies.
+
+As well, going forward, please work off the folderfix branch. This branch has the fixed dependencies and fixed folders.
+
+The only problem with folderfix is that iit is an entirely different structure from our previous project, so any past work will not merge properly. If you have work you've done on the older versions (before folderfix) we will need to manually put the changes into folderfix.
