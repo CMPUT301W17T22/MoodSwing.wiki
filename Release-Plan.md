@@ -16,13 +16,14 @@ The following use cases and functionalities should be completed for project part
 * **Use Case 3** - Edit a Mood Event
 * **Use Case 4** - Delete a Mood Event
 * **Use Case 8** - View Mood History
-    * including filtering options.
+  
 
 ***
 
 ## Final Prototype ##
 The following use cases and user stories should be completed for project part 5:
 #### Mar 13 - Mar 20
+* Implement filtering for mood history
 * Implementation of location and picture in Controller.
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
