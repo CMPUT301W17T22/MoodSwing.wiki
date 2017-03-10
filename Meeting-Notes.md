@@ -124,3 +124,11 @@ Okay so things got pretty messed up. We discovered an issue today that took the 
 As well, going forward, please work off the folderfix branch. This branch has the fixed dependencies and fixed folders.
 
 The only problem with folderfix is that iit is an entirely different structure from our previous project, so any past work will not merge properly. If you have work you've done on the older versions (before folderfix) we will need to manually put the changes into folderfix.
+
+
+## 3/9/2017. Fred, Brandon, Peter, Chris, Henry.
+
+This week, Chris did most (if not all) of the elasticsearch, Omer/Chris/Peter worked on fixing a library bug for a few hours, Henry/Brandon worked on the weekend, mainactivity as well as some tabs work and the toolbar, Fred fixed the backend for the follower/following stuff as well as implementing images and maps in the back end, Peter worked on Add Mood Event stuff.
+
+TA Tips:
+Remember to test sliding tab fragments. Keep Wow Features in mind. Problem with google maps is that there are many different versions and it is sometimes convoluted, but there is more support because many people use it. Know other options exist, one being OpenStreetMap. 
