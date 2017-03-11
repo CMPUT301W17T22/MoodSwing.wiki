@@ -23,6 +23,7 @@ The following use cases and functionalities should be completed for project part
 ## Final Prototype ##
 The following use cases and user stories should be completed for project part 5:
 #### Mar 13 - Mar 20
+* Complete UI testing for completed views
 * Implement filtering for mood history
 * Implementation of location and picture in Controller.
 * **Use Case 9** - View Mood Map
