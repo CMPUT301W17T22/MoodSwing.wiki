@@ -1,4 +1,11 @@
 ## Current Questions
+* When editing a MoodEvent does it maintain its place in chronological order of the MoodHistory list?
+    * **A:**
+    * TODO: Ask on forum.
+
+* Can you edit the location of a MoodEvent?
+    * **A:**
+    * TODO: Ask on forum.
 
 * For the "within the last week" filter on the mood map, if a single user has more than one mood event within the last week, is the filter supposed to grab multiple events from the same user within the week? Or just the most recent event from the user in the last week?
     * **A:**
