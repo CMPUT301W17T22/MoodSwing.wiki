@@ -95,12 +95,9 @@
 * https://www.somaticvision.com/products
 * https://www.dartmouth.edu/~healthed/
 
-***
-## To do:
-
 
 ***
-## References:
+## References and Reuse:
 * **"App" definition** - https://en.wikipedia.org/wiki/Mobile_app
     * grab date: 15-02-2017
 
@@ -111,3 +108,9 @@
     * author(s): Margaret Rouse, Yvette Francino
     * grab date: 15-02-2017
     * post/revision date: February 2015
+
+Some code used and modified from 
+ * http://programmerguru.com/android-tutorial/how-to-pick-image-from-gallery/ - 3/10
+ * coderzheaven.com/2012/04/20/select-an-image-from-gallery-in-android-and-show-it-in-an-imageview/ - 3/10
+ * developer.android.com/training/camera/photobasics.html - 3/12
+
