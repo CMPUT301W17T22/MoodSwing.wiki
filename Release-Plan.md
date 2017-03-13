@@ -5,8 +5,6 @@ The following use cases and functionalities should be completed for project part
 #### Feb 27 - Mar 6
 * User login and account info storage. (Chris, Omer, Peter)
 * Construction of MVC structure. (Chris, Omer, Peter)
-* **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter)
-* **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter)
 * Implementation of location and picture in MoodEvent. (Fred, Peter)
 
 #### Mar 6 - Mar 13
@@ -26,6 +24,8 @@ The following use cases and user stories should be completed for project part 5:
 * Complete UI testing for completed views
 * Implement filtering for mood history
 * Implementation of location and picture in Controller.
+* **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter)
+* **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter)
 * **Use Case 9** - View Mood Map
     * This API should be researched and decided upon before project part 4 is reached.
 
