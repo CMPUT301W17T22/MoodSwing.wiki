@@ -1,4 +1,7 @@
 ## Current Questions
+* For TA: For geolocation/google maps, should we be concerned with efficiency of battery usage? Or should accuracy be priority.
+    **A:**
+     ASK TA
 * When editing a MoodEvent does it maintain its place in chronological order of the MoodHistory list?
     * **A:**
     * TODO: Ask on forum.
