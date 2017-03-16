@@ -23,6 +23,9 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 **Next meeting**: Monday March 6, 2017. 5pm. CSC 2-18.
 
+Lab Camera and maps
+https://github.com/alisajedi/MyCameraTest1
+https://github.com/SRomansky/osmdroidLab8
 
 
 
