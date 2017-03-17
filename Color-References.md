@@ -8,7 +8,7 @@ Sad: RGB(18,0,255) hexacode: 1200FF. RGB(76, 64, 222) used in gradient.
 
 Angry: RGB(255,0,0) hexacode: FF0000. RGB(255, 90, 0) used in gradient.
 
-Disgust: RGB(110, 151, 23) hexacode: 6E9717
+Disgust: RGB(110, 151, 23) hexacode: 6E9717. RGB(174, 216, 27) used in gradient.
 
 Fearful: RGB(81,1,65) hexacode: 510141
 
