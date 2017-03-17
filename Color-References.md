@@ -6,7 +6,7 @@ Happy: RGB(252, 255, 0) hexacode: FCFF00. RGB(255, 210, 0) Used in gradient.
 
 Sad: RGB(18,0,255) hexacode: 1200FF. RGB(76, 64, 222) Used in gradient.
 
-Angry: RGB(255,0,0) hexacode: FF0000
+Angry: RGB(255,0,0) hexacode: FF0000. RGB(255, 90, 0) Used in gradient.
 
 Disgust: RGB(110, 151, 23) hexacode: 6E9717
 
