@@ -4,7 +4,7 @@ Surprised: RGB(25,234,74) hexacode: 19EA4A
 
 Happy: RGB(252, 255, 0) hexacode: FCFF00. RGB(255, 210, 0) Used in gradient.
 
-Sad: RGB(18,0,255) hexacode: 1200FF
+Sad: RGB(18,0,255) hexacode: 1200FF. RGB(76, 64, 222) Used in gradient.
 
 Angry: RGB(255,0,0) hexacode: FF0000
 
