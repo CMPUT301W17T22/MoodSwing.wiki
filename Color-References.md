@@ -1,6 +1,6 @@
 Use these colors for emotional states for example (Username was feeling "emotion") where emotion is the one of the emotions where its text is colored the codes below.
 
-Surprise: RGB(25,234,74) hexacode: 19EA4A
+Surprise: RGB(25,234,74) hexacode: 19EA4A. RGB(52, 250, 136) used in gradient.
 
 Happiness: RGB(252, 255, 0) hexacode: FCFF00. RGB(255, 210, 0) used in gradient.
 
