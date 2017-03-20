@@ -132,3 +132,11 @@ This week, Chris did most (if not all) of the elasticsearch, Omer/Chris/Peter wo
 
 TA Tips:
 Remember to test sliding tab fragments. Keep Wow Features in mind. Problem with google maps is that there are many different versions and it is sometimes convoluted, but there is more support because many people use it. Know other options exist, one being OpenStreetMap. 
+
+
+
+## 3/20/2017. Fred, Brandon, Peter, Chris, Henry.
+Henry, Fred work on Google Maps until cutoff date Saturday.
+Omer could get a head start on OSM maps in the case that Google Maps doesn't work.
+Peter and Brandon work on photos.
+Aim to meet up and work together on Sunday (the 26th) and meet up early for Thursday's lab.
