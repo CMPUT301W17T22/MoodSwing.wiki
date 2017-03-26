@@ -21,7 +21,7 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 ***
 
-**Next meeting**: Monday March 20, 2017. 5pm. Cameron Library 1-25.
+**Next meeting**: Monday March 27, 2017. 5pm. Cameron Library 1-24.
 
 Lab Camera - https://github.com/alisajedi/MyCameraTest1
 
