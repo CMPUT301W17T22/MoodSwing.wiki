@@ -109,8 +109,9 @@
     * grab date: 15-02-2017
     * post/revision date: February 2015
 
-* Some code used and modified from 
+* **Some code used and modified from** 
  * http://programmerguru.com/android-tutorial/how-to-pick-image-from-gallery/ - on <em>3/10</em>
  * coderzheaven.com/2012/04/20/select-an-image-from-gallery-in-android-and-show-it-in-an-imageview/ - on <em>3/10</em>
  * developer.android.com/training/camera/photobasics.html - on <em>3/12</em>
+ * https://www.youtube.com/watch?v=nOdSARCVYic - on <em>3/26</em>
 
