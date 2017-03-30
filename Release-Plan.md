@@ -3,17 +3,17 @@ This is a living document and will be updated as the project proceeds.
 ## Half-Way Prototype
 The following use cases and functionalities should be completed for project part 4:
 #### Feb 27 - Mar 6
-* User login and account info storage. (Chris, Omer, Peter)
-* Construction of MVC structure. (Chris, Omer, Peter)
-* Implementation of location and picture in MoodEvent. (Fred, Peter)
+* User login and account info storage. (Chris, Omer, Peter) (Completed)
+* Construction of MVC structure. (Chris, Omer, Peter) (Completed)
+* Implementation of location and picture in MoodEvent. (Fred, Peter) (Completed. Must allow permissions to use)
 
 #### Mar 6 - Mar 13
-* **Use Case 1** - Add Mood Event
+* **Use Case 1** - Add Mood Event (Completed being able to add location)
     * considerations for offline synchronization will be handled in the final prototype
-* **Use Case 2** - View a Mood Event
-* **Use Case 3** - Edit a Mood Event
-* **Use Case 4** - Delete a Mood Event
-* **Use Case 8** - View Mood History
+* **Use Case 2** - View a Mood Event (Completed)
+* **Use Case 3** - Edit a Mood Event 
+* **Use Case 4** - Delete a Mood Event 
+* **Use Case 8** - View Mood History (Completed, able to view and click on events)
   
 
 ***
@@ -26,7 +26,7 @@ The following use cases and user stories should be completed for project part 5:
 * Implementation of location and picture in Controller.
 * **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter)
 * **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter)
-* **Use Case 9** - View Mood Map
+* **Use Case 9** - View Mood Map 
     * This API should be researched and decided upon before project part 4 is reached.
 
 #### Mar 20 - Mar 27
