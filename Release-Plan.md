@@ -12,7 +12,7 @@ The following use cases and functionalities should be completed for project part
     * considerations for offline synchronization will be handled in the final prototype
 * **Use Case 2** - View a Mood Event (Completed)
 * **Use Case 3** - Edit a Mood Event 
-* **Use Case 4** - Delete a Mood Event 
+* **Use Case 4** - Delete a Mood Event (Completed)
 * **Use Case 8** - View Mood History (Completed, able to view and click on events)
   
 
@@ -24,16 +24,16 @@ The following use cases and user stories should be completed for project part 5:
 * Complete UI testing for completed views
 * Implement filtering for mood history
 * Implementation of location and picture in Controller.
-* **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter)
-* **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter)
-* **Use Case 9** - View Mood Map 
+* **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter) (Complete)
+* **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter) (Complete)
+* **Use Case 9** - View Mood Map (Nearly done, requires elastic search to be fully complete)
     * This API should be researched and decided upon before project part 4 is reached.
 
 #### Mar 20 - Mar 27
 * Image size regulation/re-sizing
 * **Use Case 7** - View Mood Feed
-    * including filtering options.
-
+    * including filtering options. 
+    * As of Mar 30, filtering is nearly complete (needs to be implemented for maps)
 #### Mar 27 - April 3
-* **"Wow" feature** - TBD
+* **"Wow" feature** - Update: Using statistics and demographics to demonstrate popularity of emotions.
     * API will likely need researching before project part 4 is reached.
