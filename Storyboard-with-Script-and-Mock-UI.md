@@ -15,10 +15,9 @@ The script below describes a generic and simple timeline of a participant's acti
 7. Angus decides he does not want to add a photo to his post but does want to add a location so he checks the Add location check box to indicate he wants to add his current location to the mood event.
 8. Angus presses the Post button to post his first mood event. 
 9. Once taken back to the Home activity, Angus decides he wants to follow some other participants in order to get some activity on his Mood Event Feed. Angus taps the menu button in the top left and then selects the Followers/Following option on the menu sidebar.
-10. Transported to the tabbed Followers/Following activity, Angus selects the Following tab. 
-11. Next he taps the Add button. This opens a dialog box to enter his friend's username. Angus enters "tingwei" and selects okay to send a follow request to his friend. When the request is sent, the dialog box is closed.
-12. Angus now uses the menu button to enter the menu sidebar and return to the Home activity. From the Home activity, he selects the follower filter on the map display and sees that tingwei has already accepted Angus' follow request because the most recent mood event post in Angus' mood event feed is tingwei's.
-13. Angus taps tingwei's mood event pin on the map to reveal tingwei's username and the emotional state of the post.
-14. Angus next wants to see the full mood event his friend posted so he taps on the mood event in his mood event feed.
-15. He is brought to a separate page to view all of the attributes of tingwei's post.
-16. Angus presses the back button to return to the Home screen happily anticipating his continued and future use of MoodSwing. 
+10. Next he taps the floating Add button. This opens a dialog box to enter his friend's username. Angus enters "tingwei" and selects okay to send a follow request to his friend. When the request is sent, the dialog box is closed.
+11. Angus now uses the menu button to enter the menu sidebar and return to the Home activity. From the Home activity, he selects the follower filter on the map display and sees that tingwei has already accepted Angus' follow request because the most recent mood event post in Angus' mood event feed is tingwei's.
+12. Angus taps tingwei's mood event pin on the map to reveal tingwei's username and the emotional state of the post.
+13. Angus next wants to see the full mood event his friend posted so he taps on the mood event in his mood event feed.
+14. He is brought to a separate page to view all of the attributes of tingwei's post.
+15. Angus presses the back button to return to the Home screen happily anticipating his continued and future use of MoodSwing. 
