@@ -10,6 +10,7 @@ The following use cases and functionalities should be completed for project part
 #### Mar 6 - Mar 13
 * **Use Case 1** - Add Mood Event (Completed being able to add location)
     * considerations for offline synchronization will be handled in the final prototype
+    * As of now Offline is being worked on
 * **Use Case 2** - View a Mood Event (Completed)
 * **Use Case 3** - Edit a Mood Event (Completed)
 * **Use Case 4** - Delete a Mood Event (Completed)
