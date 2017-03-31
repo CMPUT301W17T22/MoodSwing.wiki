@@ -11,7 +11,7 @@ The following use cases and functionalities should be completed for project part
 * **Use Case 1** - Add Mood Event (Completed being able to add location)
     * considerations for offline synchronization will be handled in the final prototype
 * **Use Case 2** - View a Mood Event (Completed)
-* **Use Case 3** - Edit a Mood Event 
+* **Use Case 3** - Edit a Mood Event (Completed)
 * **Use Case 4** - Delete a Mood Event (Completed)
 * **Use Case 8** - View Mood History (Completed, able to view and click on events)
   
@@ -22,7 +22,7 @@ The following use cases and functionalities should be completed for project part
 The following use cases and user stories should be completed for project part 5:
 #### Mar 13 - Mar 20
 * Complete UI testing for completed views
-* Implement filtering for mood history
+* Implement filtering for mood history (Nearly finished)
 * Implementation of location and picture in Controller.
 * **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter) (Complete)
 * **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter) (Complete)
