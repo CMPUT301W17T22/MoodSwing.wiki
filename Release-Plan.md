@@ -27,10 +27,11 @@ The following use cases and user stories should be completed for project part 5:
 * **Use Case 5** - Ask to Follow a Participant (Brandon, Fred, Henry, Peter) (Complete)
 * **Use Case 6** - Handle a Follow Request (Brandon, Fred, Henry, Peter) (Complete)
 * **Use Case 9** - View Mood Map (Nearly done, requires elastic search to be fully complete)
-    * This API should be researched and decided upon before project part 4 is reached.
+    * Map fragment is implemented and fetches current user location on Mood Feed. 
+    * Can view location of Mood Event when viewing Mood History on map fragment. 
 
 #### Mar 20 - Mar 27
-* Image size regulation/re-sizing
+* Image size regulation/re-sizing (Completed)
 * **Use Case 7** - View Mood Feed
     * including filtering options. 
     * As of Mar 30, filtering is nearly complete (needs to be implemented for maps)
