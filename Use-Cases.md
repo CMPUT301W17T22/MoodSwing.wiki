@@ -1,4 +1,4 @@
-This page currently includes 9 use cases that describe the basic functions of the MoodSwing app. Use cases 1-4 describe mood events, 4-5 describe requesting and accepting/declining follow requests, and use cases 7-9 describe viewing of mood events in various forms throughout the app.
+As of Project Part 5, this page currently includes 9 use cases that describe the basic functions of the MoodSwing app. Use cases 1-4 describe mood events, 4-5 describe requesting and accepting/declining follow requests, and use cases 7-9 describe viewing of mood events in various forms throughout the app.
 
 Identifying actors: https://goo.gl/P7DiQJ, was used to brainstorm use cases.
 
@@ -29,18 +29,19 @@ Postcondition | On success, participant sees their mood feed with their new mood
 ||
 Basic Flow 1| App opens a form to add a mood, and to optionally add a photo, social situation, reason for the mood event, a trigger for the mood event, and their current location. |
 2| Participant adds the information they want to the form. |
-3| Participant presses Confirm button when they are done. |
+3| Participant presses Post button when they are done. |
 4| App adds mood event to the app model with appropriate emoticons and view. |
 5| Participant is returned to their mood feed. |
 ||
 ||
 Exceptions 2.1| Participant adds a photo that is larger than 65536 bytes. |
-2.1.1| App shows error informing participant that the photo is too large. |
-2.1.2| App remains on step 2. |
+2.1.1| Photo is compressed to appropriate size. |
 2.2| Participant attempts to add a location, and no location is found. (No connection or system location disabled.) |
 2.2.1| App shows error informing participant that their location was not found. |
 3| No emotional state is entered for the mood event. (Emotional states are required.) |
 3.1| App returns to and remains on step 2 until the participant either adds a mood or cancels. |
+3.2.1| A trigger of the wrong length or format is entered |
+3.2.2| App returns to and remains on step 2 until the participant fixes trigger or cancels. |
 ||
 ||
 Qualities| Form for info entry has appropriate data entry fields. (Map for location, list of moods for emotional state, etc.). If participant is offline, mood event will be synchronized once connectivity is established. |
@@ -71,8 +72,8 @@ Basic Flow 1| Participant selects a mood event to view more details about. |
 Exceptions||
 ||
 ||
-Qualities| When offline, participant is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. |
-Constraints| Participant must be online to properly view mood events in their entirety. Participant will not view edit or delete buttons if they are not creators of the Mood Event selected.|
+Qualities| When offline, participant is treated to appropriate message when trying to view a mood event that has not loaded fully or at all. Appropriate emoji and colours will display depending on the mood selected. Fields will disappear if they were left blank by the Mood Event's owner. |
+Constraints| Participant must be online to properly view mood events in their entirety. Participant will not see edit or delete buttons if they are not creators of the Mood Event selected.|
 Includes||
 Excludes||
 Related Artifacts| EditAMoodEvent, DeleteAMoodEvent. (A participant can edit or delete a mood event after viewing it. |
@@ -100,8 +101,7 @@ Basic Flow 1| Participant chooses to edit a mood event of theirs while they are 
 ||
 ||
 Exceptions 3.1| Participant adds a photo that is larger than 65536 bytes. |
-3.1.1| App shows error informing participant that the photo is too large. |
-3.1.2| App remains on step 3. |
+3.1.1| App compresses image to acceptable size. |
 3.2| Participant attempts to add their current location, and the location is not found. (No connection or system location disabled.) |
 3.2.1| App shows error informing participant that their location was not found. |
 3.2.2| App remains on step 3. |
@@ -127,7 +127,7 @@ Participating Actors | Participant |
 Goal | Participant deletes one of their mood events. |
 Trigger | Participant chooses to delete one of their mood events. |
 Precondition | Participant is viewing a mood event they created and chooses to delete it while logged in to their account. |
-Postcondition | On success, participant is returned to whichever view they selected to view a mood event from with confirmation message of deletion. |
+Postcondition | On success, participant is returned to whichever view they selected to view a mood event from with confirmation message of deletion (ex: Mood Feed or Mood History). |
 ||
 ||
 Basic Flow 1| Participant is viewing more details of a Mood Event they created.
@@ -171,8 +171,12 @@ Exceptions 2| Username does not exist. |
 2.2| Requesting participant must repeat 2 until a valid username is entered or they cancel. |
 ||
 ||
+Exceptions 3| User is blocked by receiving participant. |
+3.1| User is unable to follow the blocked participant. |
+||
+||
 Qualities| App adds username to their following list once 2 is completed within two seconds.|
-Constraints| Requesting participant is not allowed to add their own username or participants they are already following. |
+Constraints| Requesting participant is not allowed to add their own username or participants they are already following. Requesting participants cannot add users that have blocked them. Requesting participants can follow users they have blocked. Requesting participants cannot add users with which they have pending follow requests already. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -194,13 +198,13 @@ Postcondition | Requesting participant’s request is accepted or denied, and ac
 ||
 Basic Flow 1| App prompts receiving participant with notification of request. |
 2| Receiving participant accepts or denies request. |
-3| Upon accept, receiving participant is added to requesting participants following list, and the receiving participant is notified of the request being accepted. |
+3| Upon accept, receiving participant is added to requesting participants following list, and the receiving participant has follow request moved into list of users they follow. |
 4| Upon rejection of request, request is removed. |
-5| Confirmation message is displayed showing receiving participant’s choice. |
+5| Receiving participant's Mood Events appear in Requesting participant's mood feed. |
 ||
 ||
 Exceptions||
-Qualities| Requesting participant is not notified if their request is declined, but is notified if it is accepted. |
+Qualities| |
 Constraints||
 Includes||
 Excludes||
@@ -225,13 +229,13 @@ Postcondition | On success, appropriate mood events are displayed. |
 ||
 Basic Flow 1| Participant navigates to the Mood Feed. |
 2| The most recent mood event of the participants followed are displayed. |
-3| Participant has the option to filter and sort their Mood Feed. |
+3| Participant has the option to filter and sort their Mood Feed or clear all filters. |
 4| If 3 occurs, appropriate Mood Feed values are displayed. |
 ||
 ||
 Exceptions||
-Qualities| Mood events are sorted by date and time in reverse chronological order, with the most recent being first. Mood Events can be filtered to only show results in the past week. Mood Events can be filtered to only show results with a specific emotional state. Mood Events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant is not following any other participant's, an appropriate message is displayed. |
-Constraints| Participant’s own most recent mood is not displayed, and only participants that have accepted the requesting participant’s follow request have their most recent moods displayed. |
+Qualities| Mood events are sorted by date and time in reverse chronological order, with the most recent being first, by default. Mood Events can be filtered to only show results in the past week. Mood Events can be filtered to only show results with a specific emotional state. Mood Events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant is not following any other participant's, an appropriate message is displayed. |
+Constraints| Participant’s own most recent mood event is not displayed, and only participants that have accepted the requesting participant’s follow request have their most recent moods displayed. |
 Includes||
 Excludes||
 Related Artifacts||
@@ -258,7 +262,7 @@ Basic Flow 1| Participant navigates to their Mood History. |
 ||
 ||
 Exceptions||
-Qualities| Mood events are sorted by date and time in reverse chronological order, mood events can be filtered to only show results in most recent week, mood events can be filtered to only show results with specific emotional state, mood events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant does not have any mood events, an appropriate message is displayed. |
+Qualities| Mood events are sorted by date and time in reverse chronological order by default. Mood events can be filtered to only show results in most recent week, mood events can be filtered to only show results with specific emotional state, mood events can be filtered to only show results with a matching keyword in the explanation or trigger text. If the participant does not have any mood events, an appropriate message is displayed. |
 Constraints | Only the participant’s own mood events are displayed. |
 Includes||
 Excludes||
