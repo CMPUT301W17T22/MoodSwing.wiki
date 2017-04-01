@@ -8,6 +8,8 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 *  [To Do Page (log in required)](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1qBe3b81-VOReY1ZZt61vptG6SP38KQH2Y740PFu10Ms/edit?usp=sharing)
 
+*  [Glossary and Reuse](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary-and-Reuse)
+
 *  [Slack](https://moodswingapp.slack.com)
 
 *  [Issues and Tasks](https://github.com/CMPUT301W17T22/MoodSwing/issues)
@@ -18,7 +20,6 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 *  [Storyboard Page](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Storyboard-with-Script-and-Mock-UI)
 
-*  [Glossary and Reuse](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary-and-Reuse)
 
 
 
