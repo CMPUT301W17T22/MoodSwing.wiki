@@ -18,7 +18,7 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 *  [Storyboard Page](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Storyboard-with-Script-and-Mock-UI)
 
-*  [Glossary and Reuse](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary)
+*  [Glossary and Reuse](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary-and-Reuse)
 
 
 
