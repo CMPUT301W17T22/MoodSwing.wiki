@@ -6,7 +6,7 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 
 
-*  [To Do Page](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1qBe3b81-VOReY1ZZt61vptG6SP38KQH2Y740PFu10Ms/edit?usp=sharing)
+*  [To Do Page (log in required)](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1qBe3b81-VOReY1ZZt61vptG6SP38KQH2Y740PFu10Ms/edit?usp=sharing)
 
 *  [Slack](https://moodswingapp.slack.com)
 
