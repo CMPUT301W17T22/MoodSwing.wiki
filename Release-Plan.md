@@ -39,3 +39,4 @@ The following use cases and user stories should be completed for project part 5:
 #### Mar 27 - April 3
 * **"Wow" feature** - Update: Using statistics and demographics to demonstrate popularity of emotions.
     * API will likely need researching before project part 4 is reached.
+    * As of April 2, 2017 Wow feature of statistics is completed. 
