@@ -12,4 +12,6 @@
 *details here*
 ### ProgressBar:
 *details here*
+### Custom Launcher Icon:
+*details here*
 
