@@ -1,4 +1,4 @@
-# Welcome to the MoodSwing Glossary!
+# Welcome to the MoodSwing Glossary and Code Reuse Page!
 
 ## General Rules for the Wiki
 * MoodSwing is one word with innercaps. It is **MoodSwing**, not Mood Swing, not Moodswing, not moodswing, not mood swing, not Mood_Swing, not Mood_swing, not Mood-Swing.
