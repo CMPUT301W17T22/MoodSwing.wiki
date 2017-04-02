@@ -5,7 +5,7 @@
 *It also provides statistics on the most used emotional state as well as the most amount of social situations used.
 *Finally it provides a bar graph (colored based on triggers) on the emotions used as well. 
 ### Upload image from Phone Gallery:
-*details here*
+*Allows participants to upload images from their photo gallery instead of only being allowed to take a picture when they post a new mood event.
 ### Block List:
 *The block list is a list of people you have blocked. When a user is blocked, they will not be able to send you any more requests to follow you. This feature allows participants to be able to avoid any more requests from users in the case their request is not wanted.
 ### Improved UI (is this a wow factor??):
