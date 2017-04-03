@@ -12,6 +12,7 @@ The following use cases and functionalities should be completed for project part
     * considerations for offline synchronization will be handled in the final prototype
     * As of now Offline is being worked on
     * As of 2017/04/03, you can successfully add mood events while offline.
+    * Offline functionality is partially working. When a participant loses connection and reconnects while logged in, changes are saved but when logging off the app and relogging in, changes are not saved. Offline is moved to a different branch to prevent breaking of master.
 * **Use Case 2** - View a Mood Event (Completed)
 * **Use Case 3** - Edit a Mood Event (Completed)
 * **Use Case 4** - Delete a Mood Event (Completed)
