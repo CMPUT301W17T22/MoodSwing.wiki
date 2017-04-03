@@ -15,5 +15,5 @@
 ## here*# ProgressBar:
 *The progress bar is a spinner that allows participants to know they are currently logging in and connecting to the servers. Once the progress bar is gone, the user is able to view their mood feed.
 ### Custom Launcher Icon:
-*details to come*
+Custom launcher icon created for Mood Swing app. No longer the generic android bot icon.
 
