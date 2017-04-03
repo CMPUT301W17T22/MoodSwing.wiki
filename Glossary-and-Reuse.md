@@ -119,5 +119,7 @@
  * http://stackoverflow.com/questions/30762861/how-to-handle-multiple-fragment-interaction-listeners-in-one-activity-properly - on <em>3/12<em>
  * http://stackoverflow.com/questions/9650798/hash-a-double-in-java - on <em>3/29<em>
  * http://www.android-examples.com/create-bar-chart-graph-using-mpandroidchart-library/ - on <em>4/2<em>
+ * http://stackoverflow.com/questions/28020093/comparing-multiple-integers-in-if-statement-java#28020157 - on <em>4/1<em>
+
 
 
