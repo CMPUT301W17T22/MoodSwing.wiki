@@ -117,5 +117,7 @@
  * http://stackoverflow.com/questions/27774414/add-bigger-margin-to-edittext-in-android-alertdialog - on <em>3/25<em>
  * http://www.mysamplecode.com/2012/11/android-spinner-set-selected-item-by-value.html - on <em>3/12<em>
  * http://stackoverflow.com/questions/30762861/how-to-handle-multiple-fragment-interaction-listeners-in-one-activity-properly - on <em>3/12<em>
+ * http://stackoverflow.com/questions/9650798/hash-a-double-in-java - on <em>3/29<em>
+ * http://www.android-examples.com/create-bar-chart-graph-using-mpandroidchart-library/ - on <em>4/2<em>
 
 
