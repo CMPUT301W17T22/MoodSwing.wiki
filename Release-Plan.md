@@ -32,6 +32,7 @@ The following use cases and user stories should be completed for project part 5:
 * **Use Case 9** - View Mood Map (Nearly done, requires elastic search to be fully complete)
     * Map fragment is implemented and fetches current user location on Mood Feed. 
     * Can view location of Mood Event when viewing Mood History on map fragment. 
+    * As of 2017/04/03, mood map with markers is complete thus viewing mood map is complete.
 
 #### Mar 20 - Mar 27
 * Image size regulation/re-sizing (Completed)
@@ -44,3 +45,5 @@ The following use cases and user stories should be completed for project part 5:
 * **"Wow" feature** - Update: Using statistics and demographics to demonstrate popularity of emotions.
     * API will likely need researching before project part 4 is reached.
     * As of April 2, 2017 Wow feature of statistics is completed. 
+* ** Recent updates:
+    * There is a small bug with followers and following UI that was unable to be resolved in time.
