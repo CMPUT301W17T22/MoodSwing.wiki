@@ -37,6 +37,7 @@ The following use cases and user stories should be completed for project part 5:
 * **Use Case 7** - View Mood Feed
     * including filtering options. 
     * As of Mar 30, filtering is nearly complete (needs to be implemented for maps)
+    * Filtering is complete as of 2017/04/03
 
 #### Mar 27 - April 3
 * **"Wow" feature** - Update: Using statistics and demographics to demonstrate popularity of emotions.
