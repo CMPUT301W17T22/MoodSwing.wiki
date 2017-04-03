@@ -14,6 +14,7 @@ These use cases are not final and are subject to change. All changes must be ref
 7. View Mood Feed
 8. View Mood History
 9. View Mood Map
+10. View Mood Statistics
 
 ***
 
@@ -297,5 +298,29 @@ Includes||
 Excludes||
 Related Artifacts||
 Notes| Should the map just close if the location is not found? Or should it just sit there unpopulated? |
+Open Issues||
+<br /><br />
+
+Use Case 10 | View Mood Statistics |
+---------------------|-------------------|
+Use Case Name | View Mood Statistic |
+Participating Actors | Participant |
+Goal | To View Mood Statistics for a participant |
+Trigger | The participant chooses the View Mood Statistic Button |
+Precondition | The participant wants to know their statistics regarding number of followers and participants they are currently following. The participant also wants to see their most viewed emotional state used and social situation. The participant is also logged in to their account. |
+Postcondition | On success, participant sees the above statistics |
+||
+||
+Basic Flow 1| App takes participant to the view to see their statistics. |
+||
+||
+Exceptions | 
+||
+Qualities| Information is displayed and separated appropriately for view. A graph is provided to display most used emotion.  |
+Constraints| Participants can only view their own statistics  |
+Includes||
+Excludes||
+Related Artifacts||
+Notes| |
 Open Issues||
 <br /><br />
