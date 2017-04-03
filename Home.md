@@ -26,9 +26,7 @@ To keep up to date on the most recent project goings-on, please read the most re
 
 ***
 
-**Next meeting**: Monday March 27, 2017. 5pm. Cameron Library 1-24.
 
-Lab Maps - https://github.com/SRomansky/osmdroidLab8
 
 
 
