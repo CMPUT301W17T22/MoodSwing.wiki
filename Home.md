@@ -5,12 +5,9 @@ To keep up to date on the most recent project goings-on, please read the most re
 ### Quick Links:
 
 
-
-*  [To Do Page (log in required)](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1qBe3b81-VOReY1ZZt61vptG6SP38KQH2Y740PFu10Ms/edit?usp=sharing)
+*  [Project Video](https://www.youtube.com/watch?v=u7L6nwLyHIg)
 
 *  [Glossary and Reuse](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Glossary-and-Reuse)
-
-*  [Slack](https://moodswingapp.slack.com)
 
 *  [Issues and Tasks](https://github.com/CMPUT301W17T22/MoodSwing/issues)
 
@@ -19,6 +16,8 @@ To keep up to date on the most recent project goings-on, please read the most re
 *  [Storyboard Diagram](https://github.com/CMPUT301W17T22/MoodSwing/blob/master/doc/MoodSwing%20Storyboard.pdf)
 
 *  [Storyboard Page](https://github.com/CMPUT301W17T22/MoodSwing/wiki/Storyboard-with-Script-and-Mock-UI)
+
+*  [Slack](https://moodswingapp.slack.com)
 
 
 
