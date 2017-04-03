@@ -16,4 +16,6 @@ Participants are given the opportunity to cancel follow requests if they do not 
 The progress bar is a spinner that allows participants to know they are currently logging in and connecting to the servers. Once the progress bar is gone, the user is able to view their mood feed.
 ### Custom Launcher Icon:
 Custom launcher icon created for Mood Swing app. No longer the generic android bot icon.
+### Map marker interactions:
+Clicking on a marker on the mood map will take the participant to the poster's mood event. This allows participants to view extra details for participants near by. 
 
