@@ -115,5 +115,5 @@
  * developer.android.com/training/camera/photobasics.html - on <em>3/12</em>
  * https://www.youtube.com/watch?v=nOdSARCVYic - on <em>3/26</em>
  * http://stackoverflow.com/questions/27774414/add-bigger-margin-to-edittext-in-android-alertdialog - on <em>3/25<em>
-
+ * http://www.mysamplecode.com/2012/11/android-spinner-set-selected-item-by-value.html - on <em>3/12<em>
 
